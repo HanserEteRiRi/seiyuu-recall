@@ -1,0 +1,27 @@
+{
+  "name": "bubei-seiyuu",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "data": "node tools/merge.mjs",
+    "profiles": "python tools/profiles/build.py",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "package": "npm run build && node desktop/build.mjs",
+    "smoke": "node tests/smoke.mjs && node tests/restart.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.544.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.56.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0"
+  }
+}

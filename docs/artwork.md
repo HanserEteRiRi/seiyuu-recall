@@ -1,0 +1,9 @@
+# 首页插画
+使用内置 image_gen 生成，保存为 [public/studio.png](../public/studio.png)。插画仅用于首页背景。以下为实际提示词。
+
+```
+Use case: illustration-story
+Asset type: a wide horizontal in-app banner illustration, picture only, panoramic 2.5 to 1.
+A beautiful original hand-drawn Japanese animation background painting of a young adult Japanese woman voice actor in a recording booth, seen in a close candid side profile on the RIGHT HALF of the banner. She has dark chocolate brown hair tied into a charming high messy ponytail with loose flyaway strands and two tiny mint hairpins, warm bright brown eyes, a cream oversize hoodie, retro ivory over-ear studio headphones with teal cushions and a coiled cord. She is smiling and speaking with her mouth slightly open, holding a few pages of script in her hands low down, looking slightly to the RIGHT, with a single professional suspension-mounted silver microphone and round pop filter on the far RIGHT side in front of her. Soft sunlit aquamarine studio, acoustic foam panels and large window, blurred lush foliage shadows, pale mint teal, cool celadon and buttercream palette with tiny amber accents, sparkling sunlight on her hair. Exceptionally well-drawn stylized anime art with confident delicate pencil linework, painterly cel shading, rich detail, vivid atmosphere and beautiful warm rim light, cinematic.
+Layout is critical: compose girl centered at 68% horizontal position and microphone at 90%. The entire LEFT 42% should be luminous very pale seafoam mint with soft wash of dappled sunlight and faint subtle leafy shadows at edges, very low contrast, airy, EMPTY of characters and objects for adding UI later. Seamlessly fade into the lush detailed scenery on right. Leave breathing room above her head. Edge to edge artwork. No lettering whatsoever, no UI, no words, no logos, no watermarks, no music symbols, no framing.
+```

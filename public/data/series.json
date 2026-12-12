@@ -1,0 +1,5391 @@
+[
+  {
+    "id": "bgm-7095",
+    "name": "新田恵海",
+    "url": "https://bgm.tv/person/7095",
+    "photo": "photos/series/bgm-7095.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c8/59/7095_prsn_rbDh2.jpg",
+    "roles": [
+      {
+        "name": "高坂穗乃果",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "新田惠海",
+    "kana": "にった えみ"
+  },
+  {
+    "id": "bgm-4792",
+    "name": "南條愛乃",
+    "url": "https://bgm.tv/person/4792",
+    "photo": "photos/series/bgm-4792.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/af/26/4792_prsn_b7B1A.jpg?r=1740112337",
+    "roles": [
+      {
+        "name": "绚濑绘里",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "南条爱乃",
+    "kana": "なんじょう よしの"
+  },
+  {
+    "id": "bgm-5136",
+    "name": "内田彩",
+    "url": "https://bgm.tv/person/5136",
+    "photo": "photos/series/bgm-5136.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e7/49/5136_prsn_c7tBB.jpg?r=1631019739",
+    "roles": [
+      {
+        "name": "南琴梨",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "内田彩",
+    "kana": "うちだ あや"
+  },
+  {
+    "id": "bgm-6707",
+    "name": "三森すずこ",
+    "url": "https://bgm.tv/person/6707",
+    "photo": "photos/series/bgm-6707.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ed/4c/6707_prsn_ci4Zs.jpg",
+    "roles": [
+      {
+        "name": "园田海未",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "三森铃子",
+    "kana": "みもり すずこ"
+  },
+  {
+    "id": "bgm-9387",
+    "name": "飯田里穂",
+    "url": "https://bgm.tv/person/9387",
+    "photo": "photos/series/bgm-9387.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/23/13/9387_prsn_4Ehup.jpg",
+    "roles": [
+      {
+        "name": "星空凛",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "饭田里穗",
+    "kana": "いいだ りほ"
+  },
+  {
+    "id": "bgm-9384",
+    "name": "Pile",
+    "url": "https://bgm.tv/person/9384",
+    "photo": "photos/series/bgm-9384.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/75/97/9384_prsn_dL1v0.jpg",
+    "roles": [
+      {
+        "name": "西木野真姬",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "堀绘梨子",
+    "kana": "ほり えりこ"
+  },
+  {
+    "id": "bgm-9386",
+    "name": "楠田亜衣奈",
+    "url": "https://bgm.tv/person/9386",
+    "photo": "photos/series/bgm-9386.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/9d/b5/9386_prsn_Q6MGt.jpg",
+    "roles": [
+      {
+        "name": "东条希",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "楠田亚衣奈",
+    "kana": "くすだ あいな"
+  },
+  {
+    "id": "bgm-9270",
+    "name": "久保ユリカ",
+    "url": "https://bgm.tv/person/9270",
+    "photo": "photos/series/bgm-9270.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/71/b4/9270_prsn_t0I7L.jpg?r=1731499108",
+    "roles": [
+      {
+        "name": "小泉花阳",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "久保由利香",
+    "kana": "くぼ ゆりか"
+  },
+  {
+    "id": "bgm-7278",
+    "name": "徳井青空",
+    "url": "https://bgm.tv/person/7278",
+    "photo": "photos/series/bgm-7278.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3b/1b/7278_prsn_c8rBj.jpg",
+    "roles": [
+      {
+        "name": "矢泽日香",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "德井青空",
+    "kana": "とくい そら"
+  },
+  {
+    "id": "bgm-7922",
+    "name": "櫻川めぐ",
+    "url": "https://bgm.tv/person/7922",
+    "photo": "photos/series/bgm-7922.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1b/52/7922_prsn_FU8q3.jpg",
+    "roles": [
+      {
+        "name": "绮罗翼",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      },
+      {
+        "name": "宇田川亚子",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "樱川惠",
+    "kana": "さくらがわ めぐ"
+  },
+  {
+    "id": "bgm-12443",
+    "name": "松永真穂",
+    "url": "https://bgm.tv/person/12443",
+    "photo": "photos/series/bgm-12443.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/8b/a4/12443_prsn_dw2Q8.jpg",
+    "roles": [
+      {
+        "name": "统堂英玲奈",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "松永真穗",
+    "kana": "まつなが まほ"
+  },
+  {
+    "id": "bgm-6174",
+    "name": "大橋歩夕",
+    "url": "https://bgm.tv/person/6174",
+    "photo": "photos/series/bgm-6174.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/bb/0c/6174_prsn_7WuHF.jpg?r=1521597700",
+    "roles": [
+      {
+        "name": "优木杏树",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "大桥步夕",
+    "kana": "おおはし あゆる"
+  },
+  {
+    "id": "bgm-6010",
+    "name": "東山奈央",
+    "url": "https://bgm.tv/person/6010",
+    "photo": "photos/base/bgm-6010.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/76/7d/6010_prsn_Am83H.jpg?r=1721568593",
+    "roles": [
+      {
+        "name": "高坂雪穗",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      },
+      {
+        "name": "川岛瑞树",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "东山奈央",
+    "kana": "とうやま なお"
+  },
+  {
+    "id": "bgm-5745",
+    "name": "佐倉綾音",
+    "url": "https://bgm.tv/person/5745",
+    "photo": "photos/base/bgm-5745.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b3/1a/5745_prsn_0GjVg.jpg?r=1643856929",
+    "roles": [
+      {
+        "name": "绚濑亚里沙",
+        "work": "Love Live!",
+        "url": "https://bgm.tv/subject/49294/characters",
+        "book": "lovelive"
+      },
+      {
+        "name": "美竹兰",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "佐仓绫音",
+    "kana": "さくら あやね"
+  },
+  {
+    "id": "bgm-16386",
+    "name": "伊波杏樹",
+    "url": "https://bgm.tv/person/16386",
+    "photo": "photos/series/bgm-16386.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fe/45/16386_prsn_Pdn6R.jpg",
+    "roles": [
+      {
+        "name": "高海千歌",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "伊波杏树",
+    "kana": "いなみ あんじゅ"
+  },
+  {
+    "id": "bgm-20950",
+    "name": "逢田梨香子",
+    "url": "https://bgm.tv/person/20950",
+    "photo": "photos/series/bgm-20950.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a6/ce/20950_prsn_51GV3.jpg",
+    "roles": [
+      {
+        "name": "樱内梨子",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "逢田梨香子",
+    "kana": "あいだ りかこ"
+  },
+  {
+    "id": "bgm-20951",
+    "name": "諏訪ななか",
+    "url": "https://bgm.tv/person/20951",
+    "photo": "photos/series/bgm-20951.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ea/4f/20951_prsn_6RTRi.jpg",
+    "roles": [
+      {
+        "name": "松浦果南",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "诹访奈奈香",
+    "kana": "すわ ななか"
+  },
+  {
+    "id": "bgm-20952",
+    "name": "小宮有紗",
+    "url": "https://bgm.tv/person/20952",
+    "photo": "photos/series/bgm-20952.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/58/e3/20952_prsn_5s7Uu.jpg",
+    "roles": [
+      {
+        "name": "黑泽黛雅",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "小宫有纱",
+    "kana": "こみや ありさ"
+  },
+  {
+    "id": "bgm-20953",
+    "name": "斉藤朱夏",
+    "url": "https://bgm.tv/person/20953",
+    "photo": "photos/series/bgm-20953.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2c/ec/20953_prsn_hMzQ0.jpg",
+    "roles": [
+      {
+        "name": "渡边曜",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "齐藤朱夏",
+    "kana": "さいとう しゅか"
+  },
+  {
+    "id": "bgm-20954",
+    "name": "小林愛香",
+    "url": "https://bgm.tv/person/20954",
+    "photo": "photos/series/bgm-20954.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/aa/f3/20954_prsn_KTR12.jpg?r=1740922521",
+    "roles": [
+      {
+        "name": "津岛善子",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "小林爱香",
+    "kana": "こばやし あいか"
+  },
+  {
+    "id": "bgm-20955",
+    "name": "高槻かなこ",
+    "url": "https://bgm.tv/person/20955",
+    "photo": "photos/series/bgm-20955.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/81/4f/20955_prsn_4jlxI.jpg",
+    "roles": [
+      {
+        "name": "国木田花丸",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "高槻加奈子",
+    "kana": "たかつき かなこ"
+  },
+  {
+    "id": "bgm-16033",
+    "name": "鈴木愛奈",
+    "url": "https://bgm.tv/person/16033",
+    "photo": "photos/series/bgm-16033.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ac/9c/16033_prsn_229s6.jpg",
+    "roles": [
+      {
+        "name": "小原鞠莉",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "铃木爱奈",
+    "kana": "すずき あいな"
+  },
+  {
+    "id": "bgm-20957",
+    "name": "降幡愛",
+    "url": "https://bgm.tv/person/20957",
+    "photo": "photos/series/bgm-20957.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3d/8b/20957_prsn_NjBZG.jpg",
+    "roles": [
+      {
+        "name": "黑泽露比",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "降幡爱",
+    "kana": "ふりはた あい"
+  },
+  {
+    "id": "bgm-24842",
+    "name": "佐藤日向",
+    "url": "https://bgm.tv/person/24842",
+    "photo": "photos/series/bgm-24842.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/77/31/24842_prsn_54E7r.jpg",
+    "roles": [
+      {
+        "name": "鹿角理亚",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "佐藤日向",
+    "kana": "さとう ひなた"
+  },
+  {
+    "id": "bgm-13493",
+    "name": "田野アサミ",
+    "url": "https://bgm.tv/person/13493",
+    "photo": "photos/series/bgm-13493.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/9e/dc/13493_prsn_RHb0F.jpg",
+    "roles": [
+      {
+        "name": "鹿角圣良",
+        "work": "Love Live! Sunshine!!",
+        "url": "https://bgm.tv/subject/165553/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "田野麻美",
+    "kana": "たの アサミ"
+  },
+  {
+    "id": "bgm-30811",
+    "name": "前田佳織里",
+    "url": "https://bgm.tv/person/30811",
+    "photo": "photos/series/bgm-30811.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/04/06/30811_prsn_t0VG9.jpg",
+    "roles": [
+      {
+        "name": "樱坂雫",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "前田佳织里",
+    "kana": "まえだ かおり"
+  },
+  {
+    "id": "bgm-19339",
+    "name": "鬼頭明里",
+    "url": "https://bgm.tv/person/19339",
+    "photo": "photos/base/bgm-19339.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a1/78/19339_prsn_R7laF.jpg",
+    "roles": [
+      {
+        "name": "近江彼方",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "鬼头明里",
+    "kana": "きとう あかり"
+  },
+  {
+    "id": "bgm-30812",
+    "name": "指出毬亜",
+    "url": "https://bgm.tv/person/30812",
+    "photo": "photos/series/bgm-30812.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c0/51/30812_prsn_AOw1h.jpg",
+    "roles": [
+      {
+        "name": "艾玛·维尔德",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "指出毬亚",
+    "kana": "さしで まりあ"
+  },
+  {
+    "id": "bgm-30810",
+    "name": "大西亜玖璃",
+    "url": "https://bgm.tv/person/30810",
+    "photo": "photos/series/bgm-30810.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/9a/fa/30810_prsn_ukl4j.jpg",
+    "roles": [
+      {
+        "name": "上原步梦",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "大西亚玖璃",
+    "kana": "おおにし あぐり"
+  },
+  {
+    "id": "bgm-23429",
+    "name": "相良茉優",
+    "url": "https://bgm.tv/person/23429",
+    "photo": "photos/series/bgm-23429.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/48/d0/23429_prsn_ewa0I.jpg",
+    "roles": [
+      {
+        "name": "中须霞",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "相良茉优",
+    "kana": "さがら まゆ"
+  },
+  {
+    "id": "bgm-18430",
+    "name": "久保田未夢",
+    "url": "https://bgm.tv/person/18430",
+    "photo": "photos/series/bgm-18430.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7f/37/18430_prsn_45P6R.jpg?r=1727538610",
+    "roles": [
+      {
+        "name": "朝香果林",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "久保田未梦",
+    "kana": "くぼた みゆ"
+  },
+  {
+    "id": "bgm-23846",
+    "name": "村上奈津実",
+    "url": "https://bgm.tv/person/23846",
+    "photo": "photos/series/bgm-23846.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fa/1b/23846_prsn_w2wGd.jpg",
+    "roles": [
+      {
+        "name": "宫下爱",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "村上奈津实",
+    "kana": "むらかみ なつみ"
+  },
+  {
+    "id": "bgm-29965",
+    "name": "楠木ともり",
+    "url": "https://bgm.tv/person/29965",
+    "photo": "photos/series/bgm-29965.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b8/95/29965_prsn_iY5Xl.jpg",
+    "roles": [
+      {
+        "name": "优木雪菜",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "楠木灯",
+    "kana": "くすのき ともり"
+  },
+  {
+    "id": "bgm-23439",
+    "name": "田中ちえ美",
+    "url": "https://bgm.tv/person/23439",
+    "photo": "photos/series/bgm-23439.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/10/e5/23439_prsn_36QzP.jpg",
+    "roles": [
+      {
+        "name": "天王寺璃奈",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "田中千惠美",
+    "kana": "たなか ちえみ"
+  },
+  {
+    "id": "bgm-38883",
+    "name": "矢野妃菜喜",
+    "url": "https://bgm.tv/person/38883",
+    "photo": "photos/series/bgm-38883.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/44/96/38883_prsn_Lx6i4.jpg",
+    "roles": [
+      {
+        "name": "高咲侑",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "矢野妃菜喜",
+    "kana": "やの ひなき"
+  },
+  {
+    "id": "bgm-32945",
+    "name": "小泉萌香",
+    "url": "https://bgm.tv/person/32945",
+    "photo": "photos/series/bgm-32945.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/20/bb/32945_prsn_o5Zac.jpg",
+    "roles": [
+      {
+        "name": "三船栞子",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "小泉萌香",
+    "kana": "こいずみ もえか"
+  },
+  {
+    "id": "bgm-25191",
+    "name": "内田秀",
+    "url": "https://bgm.tv/person/25191",
+    "photo": "photos/series/bgm-25191.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d7/8a/25191_prsn_7VxFW.jpg",
+    "roles": [
+      {
+        "name": "米雅·泰勒",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "内田秀",
+    "kana": "うちだ しゅう"
+  },
+  {
+    "id": "bgm-39872",
+    "name": "法元明菜",
+    "url": "https://bgm.tv/person/39872",
+    "photo": "photos/series/bgm-39872.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/28/02/39872_prsn_xK15c.jpg",
+    "roles": [
+      {
+        "name": "钟岚珠",
+        "work": "Love Live! 虹咲学园校园偶像同好会 第二季",
+        "url": "https://bgm.tv/subject/335579/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "法元明菜",
+    "kana": "ほうもと あきな"
+  },
+  {
+    "id": "bgm-32434",
+    "name": "林鼓子",
+    "url": "https://bgm.tv/person/32434",
+    "photo": "photos/series/bgm-32434.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d7/cf/32434_prsn_98Sz8.jpg",
+    "roles": [
+      {
+        "name": "优木雪菜",
+        "work": "Love Live! 虹咲学园校园偶像同好会 NEXT SKY",
+        "url": "https://bgm.tv/subject/408883/characters",
+        "book": "lovelive"
+      },
+      {
+        "name": "椎名立希",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "林鼓子",
+    "kana": "はやし ここ"
+  },
+  {
+    "id": "bgm-35786",
+    "name": "Liyuu",
+    "url": "https://bgm.tv/person/35786",
+    "photo": "photos/series/bgm-35786.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/03/90/35786_prsn_KX8f4.jpg?r=1750002826",
+    "roles": [
+      {
+        "name": "唐可可",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "黎狱",
+    "kana": "リーユウ"
+  },
+  {
+    "id": "bgm-40416",
+    "name": "伊達さゆり",
+    "url": "https://bgm.tv/person/40416",
+    "photo": "photos/series/bgm-40416.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d2/af/40416_prsn_iRn7z.jpg",
+    "roles": [
+      {
+        "name": "涩谷香音",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "伊达小百合",
+    "kana": "だて さゆり"
+  },
+  {
+    "id": "bgm-40417",
+    "name": "岬なこ",
+    "url": "https://bgm.tv/person/40417",
+    "photo": "photos/series/bgm-40417.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/56/d5/40417_prsn_cL62C.jpg",
+    "roles": [
+      {
+        "name": "岚千砂都",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "岬奈子",
+    "kana": "みさき なこ"
+  },
+  {
+    "id": "bgm-40418",
+    "name": "ペイトン尚未",
+    "url": "https://bgm.tv/person/40418",
+    "photo": "photos/series/bgm-40418.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0a/1b/40418_prsn_CU2DY.jpg",
+    "roles": [
+      {
+        "name": "平安名堇",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "Payton尚未",
+    "kana": "ペイトン なおみ"
+  },
+  {
+    "id": "bgm-40419",
+    "name": "青山なぎさ",
+    "url": "https://bgm.tv/person/40419",
+    "photo": "photos/series/bgm-40419.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1b/9e/40419_prsn_eLahc.jpg",
+    "roles": [
+      {
+        "name": "叶月恋",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "青山渚",
+    "kana": "あおやま なぎさ"
+  },
+  {
+    "id": "bgm-36063",
+    "name": "吉武千颯",
+    "url": "https://bgm.tv/person/36063",
+    "photo": "photos/series/bgm-36063.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/77/94/36063_prsn_G6bL6.jpg",
+    "roles": [
+      {
+        "name": "圣泽悠奈",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "吉武千飒",
+    "kana": "よしたけ ちはや"
+  },
+  {
+    "id": "bgm-42521",
+    "name": "結木ゆな",
+    "url": "https://bgm.tv/person/42521",
+    "photo": "photos/series/bgm-42521.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/63/09/42521_prsn_cvrdO.jpg",
+    "roles": [
+      {
+        "name": "柊摩央",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "结木由奈"
+  },
+  {
+    "id": "bgm-45760",
+    "name": "鈴原希実",
+    "url": "https://bgm.tv/person/45760",
+    "photo": "photos/series/bgm-45760.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f7/63/45760_prsn_89msI.jpg",
+    "roles": [
+      {
+        "name": "樱小路希奈子",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "铃原希实",
+    "kana": "すずはら のぞみ"
+  },
+  {
+    "id": "bgm-45761",
+    "name": "薮島朱音",
+    "url": "https://bgm.tv/person/45761",
+    "photo": "photos/series/bgm-45761.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/01/41/45761_prsn_Kj6Mj.jpg",
+    "roles": [
+      {
+        "name": "米女芽衣",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "薮岛朱音",
+    "kana": "やぶしま あかね"
+  },
+  {
+    "id": "bgm-45762",
+    "name": "大熊和奏",
+    "url": "https://bgm.tv/person/45762",
+    "photo": "photos/series/bgm-45762.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/82/2a/45762_prsn_bBKNP.jpg",
+    "roles": [
+      {
+        "name": "若菜四季",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "大熊和奏",
+    "kana": "おおくま わかな"
+  },
+  {
+    "id": "bgm-45763",
+    "name": "絵森彩",
+    "url": "https://bgm.tv/person/45763",
+    "photo": "photos/series/bgm-45763.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/6c/43/45763_prsn_1y5Ih.jpg",
+    "roles": [
+      {
+        "name": "鬼冢夏美",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "绘森彩",
+    "kana": "えもり あや"
+  },
+  {
+    "id": "bgm-47271",
+    "name": "結那",
+    "url": "https://bgm.tv/person/47271",
+    "photo": "photos/series/bgm-47271.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/86/aa/47271_prsn_SR2mX.jpg",
+    "roles": [
+      {
+        "name": "维恩·玛格丽特",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "结那"
+  },
+  {
+    "id": "bgm-55225",
+    "name": "坂倉花",
+    "url": "https://bgm.tv/person/55225",
+    "photo": "photos/series/bgm-55225.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/94/d3/55225_prsn_HZv3C.jpg",
+    "roles": [
+      {
+        "name": "鬼冢冬毬",
+        "work": "Love Live! Superstar!! 第三季",
+        "url": "https://bgm.tv/subject/404480/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "坂仓花",
+    "kana": "さかくら さくら"
+  },
+  {
+    "id": "bgm-54670",
+    "name": "楡井希実",
+    "url": "https://bgm.tv/person/54670",
+    "photo": "photos/series/bgm-54670.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f9/43/54670_prsn_462tj.jpg",
+    "roles": [
+      {
+        "name": "日野下花帆",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "榆井希实",
+    "kana": "にれい のぞみ"
+  },
+  {
+    "id": "bgm-44477",
+    "name": "野中ここな",
+    "url": "https://bgm.tv/person/44477",
+    "photo": "photos/series/bgm-44477.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f0/84/44477_prsn_OoZno.jpg?r=1740416820",
+    "roles": [
+      {
+        "name": "村野纱耶香",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "野中心菜",
+    "kana": "のなか ここな"
+  },
+  {
+    "id": "bgm-53812",
+    "name": "花宮初奈",
+    "url": "https://bgm.tv/person/53812",
+    "photo": "photos/series/bgm-53812.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ea/fa/53812_prsn_4ifKl.jpg",
+    "roles": [
+      {
+        "name": "乙宗梢",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "花宫初奈",
+    "kana": "はなみや にいな"
+  },
+  {
+    "id": "bgm-39765",
+    "name": "佐々木琴子",
+    "url": "https://bgm.tv/person/39765",
+    "photo": "photos/series/bgm-39765.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/9f/76/39765_prsn_G2cgZ.jpg",
+    "roles": [
+      {
+        "name": "夕雾缀理",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "佐佐木琴子",
+    "kana": "ささき ことこ"
+  },
+  {
+    "id": "bgm-54671",
+    "name": "菅叶和",
+    "url": "https://bgm.tv/person/54671",
+    "photo": "photos/series/bgm-54671.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ed/d1/54671_prsn_i37pq.jpg?r=1684609011",
+    "roles": [
+      {
+        "name": "大泽瑠璃乃",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "菅叶和",
+    "kana": "カン カンナ"
+  },
+  {
+    "id": "bgm-54672",
+    "name": "月音こな",
+    "url": "https://bgm.tv/person/54672",
+    "photo": "photos/series/bgm-54672.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/cf/66/54672_prsn_GcCCF.jpg",
+    "roles": [
+      {
+        "name": "藤島慈",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "月音瑚奈",
+    "kana": "つきね こな"
+  },
+  {
+    "id": "bgm-62992",
+    "name": "櫻井陽菜",
+    "url": "https://bgm.tv/person/62992",
+    "photo": "photos/series/bgm-62992.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/07/df/62992_prsn_LX8UU.jpg",
+    "roles": [
+      {
+        "name": "百生吟子",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "樱井阳菜",
+    "kana": "さくらい ひな"
+  },
+  {
+    "id": "bgm-62993",
+    "name": "葉山風花",
+    "url": "https://bgm.tv/person/62993",
+    "photo": "photos/series/bgm-62993.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/02/03/62993_prsn_M0JuX.jpg",
+    "roles": [
+      {
+        "name": "徒町小铃",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "叶山风花",
+    "kana": "はやま ふか"
+  },
+  {
+    "id": "bgm-55963",
+    "name": "来栖りん",
+    "url": "https://bgm.tv/person/55963",
+    "photo": "photos/series/bgm-55963.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1e/d1/55963_prsn_edopq.jpg",
+    "roles": [
+      {
+        "name": "安养寺姫芽",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "来栖凛",
+    "kana": "くるす りん"
+  },
+  {
+    "id": "bgm-27194",
+    "name": "小原好美",
+    "url": "https://bgm.tv/person/27194",
+    "photo": "photos/base/bgm-27194.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/e5/27194_prsn_p1LPy.jpg?r=1719567844",
+    "roles": [
+      {
+        "name": "大贺美沙知",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "小原好美",
+    "kana": "こはら このみ"
+  },
+  {
+    "id": "bgm-33381",
+    "name": "進藤あまね",
+    "url": "https://bgm.tv/person/33381",
+    "photo": "photos/series/bgm-33381.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c6/57/33381_prsn_98cx5.jpg",
+    "roles": [
+      {
+        "name": "桂城泉",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      },
+      {
+        "name": "仓田真白",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "进藤天音",
+    "kana": "しんどう あまね"
+  },
+  {
+    "id": "bgm-71538",
+    "name": "三宅美羽",
+    "url": "https://bgm.tv/person/71538",
+    "photo": "photos/series/bgm-71538.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/84/a2/71538_prsn_9hhSS.jpg",
+    "roles": [
+      {
+        "name": "赛拉丝·柳田·利林费尔德",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "三宅美羽",
+    "kana": "みやけ みう"
+  },
+  {
+    "id": "bgm-92164",
+    "name": "星宮じゅりあ",
+    "url": "https://bgm.tv/person/92164",
+    "photo": "photos/series/bgm-92164.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ca/98/92164_prsn_Zxc2S.jpg",
+    "roles": [
+      {
+        "name": "锦上莓果",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "星宫茱莉亚"
+  },
+  {
+    "id": "bgm-92165",
+    "name": "朝陽花菜",
+    "url": "https://bgm.tv/person/92165",
+    "photo": "photos/series/bgm-92165.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4e/9f/92165_prsn_zCpwv.jpg",
+    "roles": [
+      {
+        "name": "令泽葵",
+        "work": "Link！Like！LoveLive！莲之空",
+        "url": "https://bgm.tv/subject/431741/characters",
+        "book": "lovelive"
+      }
+    ],
+    "cn": "朝阳花菜"
+  },
+  {
+    "id": "bgm-9188",
+    "name": "愛美",
+    "url": "https://bgm.tv/person/9188",
+    "photo": "photos/series/bgm-9188.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c5/2c/9188_prsn_11i0v.jpg",
+    "roles": [
+      {
+        "name": "户山香澄",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "茱莉亚",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "爱美",
+    "kana": "あいみ"
+  },
+  {
+    "id": "bgm-24387",
+    "name": "大塚紗英",
+    "url": "https://bgm.tv/person/24387",
+    "photo": "photos/series/bgm-24387.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2b/60/24387_prsn_HFvnf.jpg",
+    "roles": [
+      {
+        "name": "花园多惠",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "大冢纱英",
+    "kana": "おおつか さえ"
+  },
+  {
+    "id": "bgm-24388",
+    "name": "西本りみ",
+    "url": "https://bgm.tv/person/24388",
+    "photo": "photos/series/bgm-24388.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/44/3f/24388_prsn_2k76F.jpg",
+    "roles": [
+      {
+        "name": "牛込里美",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "西本里美",
+    "kana": "にしもと りみ"
+  },
+  {
+    "id": "bgm-7609",
+    "name": "大橋彩香",
+    "url": "https://bgm.tv/person/7609",
+    "photo": "photos/series/bgm-7609.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/72/57/7609_prsn_vIk14.jpg",
+    "roles": [
+      {
+        "name": "山吹沙绫",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "岛村卯月",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "大桥彩香",
+    "kana": "おおはし あやか"
+  },
+  {
+    "id": "bgm-16232",
+    "name": "伊藤彩沙",
+    "url": "https://bgm.tv/person/16232",
+    "photo": "photos/series/bgm-16232.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7b/c4/16232_prsn_9I914.jpg",
+    "roles": [
+      {
+        "name": "市谷有咲",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "伊藤彩沙",
+    "kana": "いとう あやさ"
+  },
+  {
+    "id": "bgm-4850",
+    "name": "加藤英美里",
+    "url": "https://bgm.tv/person/4850",
+    "photo": "photos/base/bgm-4850.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d0/75/4850_prsn_rCSe4.jpg?r=1576158306",
+    "roles": [
+      {
+        "name": "上原绯玛丽",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "加藤英美里",
+    "kana": "かとう えみり"
+  },
+  {
+    "id": "bgm-5142",
+    "name": "三澤紗千香",
+    "url": "https://bgm.tv/person/5142",
+    "photo": "photos/series/bgm-5142.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e2/2c/5142_prsn_zpfRo.jpg?r=1570201213",
+    "roles": [
+      {
+        "name": "青叶摩卡",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "三泽纱千香",
+    "kana": "みさわ さちか"
+  },
+  {
+    "id": "bgm-5119",
+    "name": "日笠陽子",
+    "url": "https://bgm.tv/person/5119",
+    "photo": "photos/base/bgm-5119.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ad/0b/5119_prsn_cJJCQ.jpg?r=1673236110",
+    "roles": [
+      {
+        "name": "宇田川巴",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "日笠阳子",
+    "kana": "ひかさ ようこ"
+  },
+  {
+    "id": "bgm-5941",
+    "name": "金元寿子",
+    "url": "https://bgm.tv/person/5941",
+    "photo": "photos/base/bgm-5941.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4d/f9/5941_prsn_jrNMx.jpg?r=1725543512",
+    "roles": [
+      {
+        "name": "羽泽鸫",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "金元寿子",
+    "kana": "かねもと ひさこ"
+  },
+  {
+    "id": "bgm-28452",
+    "name": "前島亜美",
+    "url": "https://bgm.tv/person/28452",
+    "photo": "photos/series/bgm-28452.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/08/c4/28452_prsn_877F9.jpg?r=1585416531",
+    "roles": [
+      {
+        "name": "丸山彩",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "前岛亚美",
+    "kana": "まえしま あみ"
+  },
+  {
+    "id": "bgm-15287",
+    "name": "小澤亜李",
+    "url": "https://bgm.tv/person/15287",
+    "photo": "photos/base/bgm-15287.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/db/ff/15287_prsn_W8h04.jpg?r=1689137730",
+    "roles": [
+      {
+        "name": "冰川日菜",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "小泽亚李",
+    "kana": "おざわ あり"
+  },
+  {
+    "id": "bgm-7307",
+    "name": "上坂すみれ",
+    "url": "https://bgm.tv/person/7307",
+    "photo": "photos/base/bgm-7307.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d3/30/7307_prsn_W3bk0.jpg?r=1754048695",
+    "roles": [
+      {
+        "name": "白鹭千圣",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "安娜斯塔西娅",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "上坂堇",
+    "kana": "うえさか すみれ"
+  },
+  {
+    "id": "bgm-5678",
+    "name": "中上育実",
+    "url": "https://bgm.tv/person/5678",
+    "photo": "photos/series/bgm-5678.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c1/6b/5678_prsn_XI543.jpg",
+    "roles": [
+      {
+        "name": "大和麻弥",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "中上育实",
+    "kana": "なかがみ いくみ"
+  },
+  {
+    "id": "bgm-15983",
+    "name": "秦佐和子",
+    "url": "https://bgm.tv/person/15983",
+    "photo": "photos/series/bgm-15983.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/64/46/15983_prsn_N9gnk.jpg?r=1476871096",
+    "roles": [
+      {
+        "name": "若宫伊芙",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "秦佐和子",
+    "kana": "はた さわこ"
+  },
+  {
+    "id": "bgm-25428",
+    "name": "相羽あいな",
+    "url": "https://bgm.tv/person/25428",
+    "photo": "photos/series/bgm-25428.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fd/73/25428_prsn_hXpZs.jpg",
+    "roles": [
+      {
+        "name": "凑友希那",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "相羽爱奈",
+    "kana": "あいば あいな"
+  },
+  {
+    "id": "bgm-4671",
+    "name": "工藤晴香",
+    "url": "https://bgm.tv/person/4671",
+    "photo": "photos/series/bgm-4671.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b0/1c/4671_prsn_p1xXW.jpg",
+    "roles": [
+      {
+        "name": "冰川纱夜",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "工藤晴香",
+    "kana": "くどう はるか"
+  },
+  {
+    "id": "bgm-10100",
+    "name": "遠藤ゆりか",
+    "url": "https://bgm.tv/person/10100",
+    "photo": "photos/series/bgm-10100.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/61/80/10100_prsn_thRI2.jpg?r=1492880222",
+    "roles": [
+      {
+        "name": "今井莉莎",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "远藤祐里香",
+    "kana": "えんどう ゆりか"
+  },
+  {
+    "id": "bgm-19356",
+    "name": "中島由貴",
+    "url": "https://bgm.tv/person/19356",
+    "photo": "photos/series/bgm-19356.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0a/4c/19356_prsn_l8Cdj.jpg?r=1749713329",
+    "roles": [
+      {
+        "name": "今井莉莎",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "乙仓悠贵",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "中岛由贵",
+    "kana": "なかしま ゆき"
+  },
+  {
+    "id": "bgm-4698",
+    "name": "明坂聡美",
+    "url": "https://bgm.tv/person/4698",
+    "photo": "photos/series/bgm-4698.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/44/ff/4698_prsn_K78E4.jpg?r=1503560197",
+    "roles": [
+      {
+        "name": "白金燐子",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "明坂聪美",
+    "kana": "あけさか さとみ"
+  },
+  {
+    "id": "bgm-33631",
+    "name": "志崎樺音",
+    "url": "https://bgm.tv/person/33631",
+    "photo": "photos/series/bgm-33631.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/67/b1/33631_prsn_6ROTx.jpg",
+    "roles": [
+      {
+        "name": "白金燐子",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "志崎桦音",
+    "kana": "しざき かのん"
+  },
+  {
+    "id": "bgm-10600",
+    "name": "伊藤美来",
+    "url": "https://bgm.tv/person/10600",
+    "photo": "photos/base/bgm-10600.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/72/5a/10600_prsn_g9nsO.jpg",
+    "roles": [
+      {
+        "name": "弦卷心",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "七尾百合子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "伊藤美来",
+    "kana": "いとう みく"
+  },
+  {
+    "id": "bgm-10601",
+    "name": "田所あずさ",
+    "url": "https://bgm.tv/person/10601",
+    "photo": "photos/series/bgm-10601.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/8a/4a/10601_prsn_wfyY0.jpg?r=1695022334",
+    "roles": [
+      {
+        "name": "濑田薰",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "最上静香",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田所梓",
+    "kana": "たどころ あずさ"
+  },
+  {
+    "id": "bgm-13179",
+    "name": "吉田有里",
+    "url": "https://bgm.tv/person/13179",
+    "photo": "photos/series/bgm-13179.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b1/81/13179_prsn_Ioiyo.jpg?r=1740118864",
+    "roles": [
+      {
+        "name": "北泽育美",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "吉田有里",
+    "kana": "よしだ ゆーり"
+  },
+  {
+    "id": "bgm-13214",
+    "name": "豊田萌絵",
+    "url": "https://bgm.tv/person/13214",
+    "photo": "photos/series/bgm-13214.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/62/56/13214_prsn_85HbA.jpg",
+    "roles": [
+      {
+        "name": "松原花音",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "丰田萌绘",
+    "kana": "とよた もえ"
+  },
+  {
+    "id": "bgm-9560",
+    "name": "黒沢ともよ",
+    "url": "https://bgm.tv/person/9560",
+    "photo": "photos/base/bgm-9560.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/dd/f8/9560_prsn_X7Z7F.jpg?r=1688189964",
+    "roles": [
+      {
+        "name": "米歇尔 / 奥泽美咲",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "赤城米莉亚",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "黑泽朋世",
+    "kana": "くろさわ ともよ"
+  },
+  {
+    "id": "bgm-23053",
+    "name": "小原莉子",
+    "url": "https://bgm.tv/person/23053",
+    "photo": "photos/series/bgm-23053.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b4/24/23053_prsn_4by44.jpg",
+    "roles": [
+      {
+        "name": "LOCK / 朝日六花",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "小原莉子",
+    "kana": "こはら りこ"
+  },
+  {
+    "id": "bgm-34141",
+    "name": "Raychell",
+    "url": "https://bgm.tv/person/34141",
+    "photo": "photos/series/bgm-34141.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0c/6c/34141_prsn_X00p6.jpg",
+    "roles": [
+      {
+        "name": "LAYER / 和奏瑞依",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "kana": "レイチェル"
+  },
+  {
+    "id": "bgm-34143",
+    "name": "夏芽",
+    "url": "https://bgm.tv/person/34143",
+    "photo": "photos/series/bgm-34143.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/02/b9/34143_prsn_yEBVu.jpg",
+    "roles": [
+      {
+        "name": "MASKING / 佐藤益木",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "夏芽",
+    "kana": "なつめ"
+  },
+  {
+    "id": "bgm-33057",
+    "name": "倉知玲鳳",
+    "url": "https://bgm.tv/person/33057",
+    "photo": "photos/series/bgm-33057.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/84/51/33057_prsn_0bs5W.jpg",
+    "roles": [
+      {
+        "name": "PAREO / 鳰原令王那",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "仓知玲凤",
+    "kana": "くらち れお"
+  },
+  {
+    "id": "bgm-32638",
+    "name": "紡木吏佐",
+    "url": "https://bgm.tv/person/32638",
+    "photo": "photos/series/bgm-32638.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/5b/f3/32638_prsn_S9b0S.jpg",
+    "roles": [
+      {
+        "name": "CHU² / 珠手知由",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "纺木吏佐",
+    "kana": "つむぎ りさ"
+  },
+  {
+    "id": "bgm-8403",
+    "name": "洲崎綾",
+    "url": "https://bgm.tv/person/8403",
+    "photo": "photos/base/bgm-8403.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/37/de/8403_prsn_w98m9.jpg",
+    "roles": [
+      {
+        "name": "月岛麻里奈",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      },
+      {
+        "name": "新田美波",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "洲崎绫",
+    "kana": "すざき あや"
+  },
+  {
+    "id": "bgm-37185",
+    "name": "直田姫奈",
+    "url": "https://bgm.tv/person/37185",
+    "photo": "photos/series/bgm-37185.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/73/0d/37185_prsn_cZ0h3.jpg",
+    "roles": [
+      {
+        "name": "桐谷透子",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "直田姬奈",
+    "kana": "すぐた ひな"
+  },
+  {
+    "id": "bgm-37186",
+    "name": "西尾夕香",
+    "url": "https://bgm.tv/person/37186",
+    "photo": "photos/series/bgm-37186.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e2/91/37186_prsn_9Lbpp.jpg",
+    "roles": [
+      {
+        "name": "广町七深",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "西尾夕香",
+    "kana": "にしお ゆうか"
+  },
+  {
+    "id": "bgm-37187",
+    "name": "mika",
+    "url": "https://bgm.tv/person/37187",
+    "photo": "photos/series/bgm-37187.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d0/f0/37187_prsn_N8T8m.jpg",
+    "roles": [
+      {
+        "name": "二叶筑紫",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "kana": "ミカ"
+  },
+  {
+    "id": "bgm-32371",
+    "name": "Ayasa",
+    "url": "https://bgm.tv/person/32371",
+    "photo": "photos/series/bgm-32371.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/32/69/32371_prsn_18mZ2.jpg",
+    "roles": [
+      {
+        "name": "八潮瑠唯",
+        "work": "BanG Dream! 少女乐团派对！",
+        "url": "https://bgm.tv/subject/208415/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "岛村绚沙",
+    "kana": "しまむら あやさ"
+  },
+  {
+    "id": "bgm-26815",
+    "name": "尾崎由香",
+    "url": "https://bgm.tv/person/26815",
+    "photo": "photos/series/bgm-26815.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0f/ca/26815_prsn_MR38b.jpg?r=1569925011",
+    "roles": [
+      {
+        "name": "户山明日香",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "尾崎由香",
+    "kana": "おざき ゆか"
+  },
+  {
+    "id": "bgm-40794",
+    "name": "羊宮妃那",
+    "url": "https://bgm.tv/person/40794",
+    "photo": "photos/base/bgm-40794.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f3/83/40794_prsn_4cu5z.jpg?r=1731846554",
+    "roles": [
+      {
+        "name": "高松灯",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "羊宫妃那",
+    "kana": "ようみや ひな"
+  },
+  {
+    "id": "bgm-53240",
+    "name": "立石凛",
+    "url": "https://bgm.tv/person/53240",
+    "photo": "photos/series/bgm-53240.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/20/35/53240_prsn_g9Q6L.jpg",
+    "roles": [
+      {
+        "name": "千早爱音",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "立石凜",
+    "kana": "たていし りん"
+  },
+  {
+    "id": "bgm-42304",
+    "name": "青木陽菜",
+    "url": "https://bgm.tv/person/42304",
+    "photo": "photos/series/bgm-42304.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/69/bf/42304_prsn_QQeqm.jpg",
+    "roles": [
+      {
+        "name": "要乐奈",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "青木阳菜",
+    "kana": "あおき ひな"
+  },
+  {
+    "id": "bgm-53241",
+    "name": "小日向美香",
+    "url": "https://bgm.tv/person/53241",
+    "photo": "photos/series/bgm-53241.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/be/3f/53241_prsn_2BG4R.jpg",
+    "roles": [
+      {
+        "name": "长崎爽世",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "小日向美香",
+    "kana": "こひなたみか"
+  },
+  {
+    "id": "bgm-42162",
+    "name": "反田葉月",
+    "url": "https://bgm.tv/person/42162",
+    "photo": "photos/series/bgm-42162.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0a/d6/42162_prsn_Vn1DH.jpg",
+    "roles": [
+      {
+        "name": "纯田真奈",
+        "work": "BanG Dream! It's MyGO!!!!!",
+        "url": "https://bgm.tv/subject/428735/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "反田叶月",
+    "kana": "たんだ はづき"
+  },
+  {
+    "id": "bgm-19355",
+    "name": "高尾奏音",
+    "url": "https://bgm.tv/person/19355",
+    "photo": "photos/base/bgm-19355.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fa/39/19355_prsn_rSYZR.jpg",
+    "roles": [
+      {
+        "name": "丰川祥子",
+        "work": "BanG Dream! Ave Mujica",
+        "url": "https://bgm.tv/subject/454684/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "高尾奏音",
+    "kana": "たかお かのん"
+  },
+  {
+    "id": "bgm-44256",
+    "name": "渡瀬結月",
+    "url": "https://bgm.tv/person/44256",
+    "photo": "photos/series/bgm-44256.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/dd/04/44256_prsn_hAHBG.jpg",
+    "roles": [
+      {
+        "name": "若叶睦",
+        "work": "BanG Dream! Ave Mujica",
+        "url": "https://bgm.tv/subject/454684/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "渡濑结月"
+  },
+  {
+    "id": "bgm-22181",
+    "name": "佐々木李子",
+    "url": "https://bgm.tv/person/22181",
+    "photo": "photos/series/bgm-22181.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/05/dc/22181_prsn_gjyRR.jpg",
+    "roles": [
+      {
+        "name": "三角初华",
+        "work": "BanG Dream! Ave Mujica",
+        "url": "https://bgm.tv/subject/454684/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "佐佐木李子",
+    "kana": "ささき りこ"
+  },
+  {
+    "id": "bgm-44250",
+    "name": "岡田夢以",
+    "url": "https://bgm.tv/person/44250",
+    "photo": "photos/series/bgm-44250.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/17/94/44250_prsn_003lf.jpg?r=1738652835",
+    "roles": [
+      {
+        "name": "八幡海铃",
+        "work": "BanG Dream! Ave Mujica",
+        "url": "https://bgm.tv/subject/454684/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "冈田梦以"
+  },
+  {
+    "id": "bgm-56021",
+    "name": "米澤茜",
+    "url": "https://bgm.tv/person/56021",
+    "photo": "photos/series/bgm-56021.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0f/86/56021_prsn_XXl55.jpg",
+    "roles": [
+      {
+        "name": "祐天寺若麦",
+        "work": "BanG Dream! Ave Mujica",
+        "url": "https://bgm.tv/subject/454684/characters",
+        "book": "bandori"
+      }
+    ],
+    "cn": "米泽茜"
+  },
+  {
+    "id": "bgm-4856",
+    "name": "戸松遥",
+    "url": "https://bgm.tv/person/4856",
+    "photo": "photos/base/bgm-4856.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7e/b2/4856_prsn_TEvPG.jpg?r=1590322711",
+    "roles": [
+      {
+        "name": "日高爱",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "户松遥",
+    "kana": "とまつはるか"
+  },
+  {
+    "id": "bgm-4765",
+    "name": "花澤香菜",
+    "url": "https://bgm.tv/person/4765",
+    "photo": "photos/base/bgm-4765.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ae/ff/4765_prsn_04olO.jpg?r=1630981320",
+    "roles": [
+      {
+        "name": "水谷绘理",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "花泽香菜",
+    "kana": "はなざわ かな"
+  },
+  {
+    "id": "bgm-4667",
+    "name": "三瓶由布子",
+    "url": "https://bgm.tv/person/4667",
+    "photo": "photos/series/bgm-4667.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e1/88/4667_prsn_d7Y77.jpg",
+    "roles": [
+      {
+        "name": "秋月凉",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "三瓶由布子",
+    "kana": "さんぺい ゆうこ"
+  },
+  {
+    "id": "bgm-4991",
+    "name": "中村繪里子",
+    "url": "https://bgm.tv/person/4991",
+    "photo": "photos/base/bgm-4991.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e1/aa/4991_prsn_scKZ8.jpg?r=1514287017",
+    "roles": [
+      {
+        "name": "天海春香",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "中村绘里子",
+    "kana": "なかむら えりこ"
+  },
+  {
+    "id": "bgm-4990",
+    "name": "下田麻美",
+    "url": "https://bgm.tv/person/4990",
+    "photo": "photos/series/bgm-4990.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/14/f3/4990_prsn_Amyu9.jpg?r=1514287244",
+    "roles": [
+      {
+        "name": "双海真美",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      },
+      {
+        "name": "双海亚美",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "下田麻美",
+    "kana": "しもだ あさみ"
+  },
+  {
+    "id": "bgm-4604",
+    "name": "たかはし智秋",
+    "url": "https://bgm.tv/person/4604",
+    "photo": "photos/series/bgm-4604.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ae/c0/4604_prsn_1gG83.jpg?r=1632920674",
+    "roles": [
+      {
+        "name": "三浦梓",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高桥智秋",
+    "kana": "たかはし ちあき"
+  },
+  {
+    "id": "bgm-3936",
+    "name": "釘宮理恵",
+    "url": "https://bgm.tv/person/3936",
+    "photo": "photos/base/bgm-3936.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/24/4e/3936_prsn_IbBiI.jpg?r=1643438575",
+    "roles": [
+      {
+        "name": "水濑伊织",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "钉宫理惠",
+    "kana": "くぎみや りえ"
+  },
+  {
+    "id": "bgm-5442",
+    "name": "仁後真耶子",
+    "url": "https://bgm.tv/person/5442",
+    "photo": "photos/series/bgm-5442.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/43/73/5442_prsn_30zLc.jpg?r=1611244155",
+    "roles": [
+      {
+        "name": "高槻弥生",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "仁后真耶子",
+    "kana": "にご まやこ"
+  },
+  {
+    "id": "bgm-3934",
+    "name": "若林直美",
+    "url": "https://bgm.tv/person/3934",
+    "photo": "photos/series/bgm-3934.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b1/c9/3934_prsn_if113.jpg",
+    "roles": [
+      {
+        "name": "秋月律子",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "若林直美",
+    "kana": "わかばやし なおみ"
+  },
+  {
+    "id": "bgm-4061",
+    "name": "今井麻美",
+    "url": "https://bgm.tv/person/4061",
+    "photo": "photos/base/bgm-4061.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e7/42/4061_prsn_M4lqW.jpg?r=1610981226",
+    "roles": [
+      {
+        "name": "如月千早",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "今井麻美",
+    "kana": "いまい あさみ"
+  },
+  {
+    "id": "bgm-5827",
+    "name": "浅倉杏美",
+    "url": "https://bgm.tv/person/5827",
+    "photo": "photos/base/bgm-5827.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/55/8c/5827_prsn_F17F2.jpg?r=1428402015",
+    "roles": [
+      {
+        "name": "萩原雪步",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "浅仓杏美",
+    "kana": "あさくら あずみ"
+  },
+  {
+    "id": "bgm-5439",
+    "name": "平田宏美",
+    "url": "https://bgm.tv/person/5439",
+    "photo": "photos/series/bgm-5439.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ca/e6/5439_prsn_mD89W.jpg?r=1608450597",
+    "roles": [
+      {
+        "name": "菊地真",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "平田宏美",
+    "kana": "ひらた ひろみ"
+  },
+  {
+    "id": "bgm-5826",
+    "name": "長谷川明子",
+    "url": "https://bgm.tv/person/5826",
+    "photo": "photos/series/bgm-5826.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1c/68/5826_prsn_Iitw4.jpg",
+    "roles": [
+      {
+        "name": "星井美希",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "长谷川明子",
+    "kana": "はせがわ あきこ"
+  },
+  {
+    "id": "bgm-5825",
+    "name": "原由実",
+    "url": "https://bgm.tv/person/5825",
+    "photo": "photos/series/bgm-5825.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c7/71/5825_prsn_i4twf.jpg?r=1705767026",
+    "roles": [
+      {
+        "name": "四条贵音",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原由实",
+    "kana": "はら ゆみ"
+  },
+  {
+    "id": "bgm-5824",
+    "name": "沼倉愛美",
+    "url": "https://bgm.tv/person/5824",
+    "photo": "photos/base/bgm-5824.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/38/bf/5824_prsn_7eWbT.jpg",
+    "roles": [
+      {
+        "name": "我那霸响",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "沼仓爱美",
+    "kana": "ぬまくら まなみ"
+  },
+  {
+    "id": "bgm-5629",
+    "name": "滝田樹里",
+    "url": "https://bgm.tv/person/5629",
+    "photo": "photos/series/bgm-5629.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4a/36/5629_prsn_hf2s2.jpg?r=1608449889",
+    "roles": [
+      {
+        "name": "音无小鸟",
+        "work": "偶像大师",
+        "url": "https://bgm.tv/subject/11577/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "泷田树里",
+    "kana": "たきた じゅり"
+  },
+  {
+    "id": "bgm-6133",
+    "name": "渡部優衣",
+    "url": "https://bgm.tv/person/6133",
+    "photo": "photos/series/bgm-6133.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3f/13/6133_prsn_29R2y.jpg?r=1499911845",
+    "roles": [
+      {
+        "name": "横山奈绪",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "渡部优衣",
+    "kana": "わたなべ ゆい"
+  },
+  {
+    "id": "bgm-15802",
+    "name": "大関英里",
+    "url": "https://bgm.tv/person/15802",
+    "photo": "photos/series/bgm-15802.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/73/e9/15802_prsn_z7g58.jpg",
+    "roles": [
+      {
+        "name": "佐竹美奈子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "大关英里",
+    "kana": "おおぜき えり"
+  },
+  {
+    "id": "bgm-9298",
+    "name": "山崎はるか",
+    "url": "https://bgm.tv/person/9298",
+    "photo": "photos/series/bgm-9298.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/00/49/9298_prsn_HKU3H.jpg",
+    "roles": [
+      {
+        "name": "春日未来",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山崎遥",
+    "kana": "やまざき はるか"
+  },
+  {
+    "id": "bgm-9978",
+    "name": "田村奈央",
+    "url": "https://bgm.tv/person/9978",
+    "photo": "photos/series/bgm-9978.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/56/33/9978_prsn_f1E35.jpg",
+    "roles": [
+      {
+        "name": "木下日向",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田村奈央",
+    "kana": "たむら なお"
+  },
+  {
+    "id": "bgm-13401",
+    "name": "駒形友梨",
+    "url": "https://bgm.tv/person/13401",
+    "photo": "photos/series/bgm-13401.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fc/d5/13401_prsn_4z8Qr.jpg",
+    "roles": [
+      {
+        "name": "高山纱代子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "驹形友梨",
+    "kana": "こまがた ゆり"
+  },
+  {
+    "id": "bgm-8138",
+    "name": "種田梨沙",
+    "url": "https://bgm.tv/person/8138",
+    "photo": "photos/base/bgm-8138.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/07/06/8138_prsn_azY4i.jpg?r=1581916191",
+    "roles": [
+      {
+        "name": "田中琴叶",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "种田梨沙",
+    "kana": "たねだ りさ"
+  },
+  {
+    "id": "bgm-7837",
+    "name": "小岩井ことり",
+    "url": "https://bgm.tv/person/7837",
+    "photo": "photos/base/bgm-7837.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ba/4c/7837_prsn_8CF0g.jpg?r=1750315712",
+    "roles": [
+      {
+        "name": "天空桥朋花",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小岩井小鸟",
+    "kana": "こいわい ことり"
+  },
+  {
+    "id": "bgm-13565",
+    "name": "麻倉もも",
+    "url": "https://bgm.tv/person/13565",
+    "photo": "photos/series/bgm-13565.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/da/4d/13565_prsn_O5155.jpg",
+    "roles": [
+      {
+        "name": "箱崎星梨花",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "麻仓桃",
+    "kana": "あさくら もも"
+  },
+  {
+    "id": "bgm-9096",
+    "name": "村川梨衣",
+    "url": "https://bgm.tv/person/9096",
+    "photo": "photos/base/bgm-9096.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/45/2e/9096_prsn_9Qrr3.jpg?r=1740108890",
+    "roles": [
+      {
+        "name": "松田亚利沙",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "村川梨衣",
+    "kana": "むらかわ りえ"
+  },
+  {
+    "id": "bgm-13581",
+    "name": "夏川椎菜",
+    "url": "https://bgm.tv/person/13581",
+    "photo": "photos/series/bgm-13581.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2b/6e/13581_prsn_31KqK.jpg",
+    "roles": [
+      {
+        "name": "望月杏奈",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "夏川椎菜",
+    "kana": "なつかわ しいな"
+  },
+  {
+    "id": "bgm-7734",
+    "name": "木戸衣吹",
+    "url": "https://bgm.tv/person/7734",
+    "photo": "photos/base/bgm-7734.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/20/a9/7734_prsn_A1CgH.jpg?r=1616506490",
+    "roles": [
+      {
+        "name": "矢吹可奈",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "木户衣吹",
+    "kana": "きど いぶき"
+  },
+  {
+    "id": "bgm-15619",
+    "name": "郁原ゆう",
+    "url": "https://bgm.tv/person/15619",
+    "photo": "photos/series/bgm-15619.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/dc/d2/15619_prsn_wZswQ.jpg?r=1506852945",
+    "roles": [
+      {
+        "name": "艾米莉·司徒亚特",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "郁原优",
+    "kana": "かはら ゆう"
+  },
+  {
+    "id": "bgm-15900",
+    "name": "稲川英里",
+    "url": "https://bgm.tv/person/15900",
+    "photo": "photos/series/bgm-15900.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/41/d0/15900_prsn_yvd25.jpg",
+    "roles": [
+      {
+        "name": "大神环",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "稻川英里",
+    "kana": "いながわ えり"
+  },
+  {
+    "id": "bgm-7163",
+    "name": "平山笑美",
+    "url": "https://bgm.tv/person/7163",
+    "photo": "photos/series/bgm-7163.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ac/c1/7163_prsn_7FZlm.jpg",
+    "roles": [
+      {
+        "name": "北上丽花",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "平山笑美",
+    "kana": "ひらやま えみ"
+  },
+  {
+    "id": "bgm-13164",
+    "name": "上田麗奈",
+    "url": "https://bgm.tv/person/13164",
+    "photo": "photos/base/bgm-13164.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c5/14/13164_prsn_KWnmW.jpg?r=1752543801",
+    "roles": [
+      {
+        "name": "高坂海美",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "上田丽奈",
+    "kana": "うえだ れいな"
+  },
+  {
+    "id": "bgm-13201",
+    "name": "角元明日香",
+    "url": "https://bgm.tv/person/13201",
+    "photo": "photos/series/bgm-13201.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a7/c0/13201_prsn_h66FH.jpg",
+    "roles": [
+      {
+        "name": "岛原埃琳娜",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "角元明日香",
+    "kana": "かくもと あすか"
+  },
+  {
+    "id": "bgm-5158",
+    "name": "斉藤佑圭",
+    "url": "https://bgm.tv/person/5158",
+    "photo": "photos/series/bgm-5158.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a7/d9/5158_prsn_6Y68W.jpg",
+    "roles": [
+      {
+        "name": "永吉昴",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "齐藤佑圭",
+    "kana": "さいとう ゆか"
+  },
+  {
+    "id": "bgm-7804",
+    "name": "小笠原早紀",
+    "url": "https://bgm.tv/person/7804",
+    "photo": "photos/series/bgm-7804.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fd/70/7804_prsn_roNgR.jpg?r=1626716730",
+    "roles": [
+      {
+        "name": "野野原茜",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小笠原早纪",
+    "kana": "おがさわら さき"
+  },
+  {
+    "id": "bgm-10757",
+    "name": "髙橋ミナミ",
+    "url": "https://bgm.tv/person/10757",
+    "photo": "photos/base/bgm-10757.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e5/5f/10757_prsn_blW8L.jpg?r=1558165979",
+    "roles": [
+      {
+        "name": "马场木实",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高桥未奈美",
+    "kana": "たかはし みなみ"
+  },
+  {
+    "id": "bgm-15899",
+    "name": "浜崎奈々",
+    "url": "https://bgm.tv/person/15899",
+    "photo": "photos/series/bgm-15899.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/cf/53/15899_prsn_fB40U.jpg?r=1608450348",
+    "roles": [
+      {
+        "name": "福田法子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "滨崎奈奈",
+    "kana": "はまさき なな"
+  },
+  {
+    "id": "bgm-13562",
+    "name": "戸田めぐみ",
+    "url": "https://bgm.tv/person/13562",
+    "photo": "photos/base/bgm-13562.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/95/06/13562_prsn_9mMrZ.jpg",
+    "roles": [
+      {
+        "name": "舞滨步",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "户田惠",
+    "kana": "とだ めぐみ"
+  },
+  {
+    "id": "bgm-15303",
+    "name": "阿部里果",
+    "url": "https://bgm.tv/person/15303",
+    "photo": "photos/series/bgm-15303.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/6d/d0/15303_prsn_BB4S6.jpg",
+    "roles": [
+      {
+        "name": "真壁瑞希",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "阿部里果",
+    "kana": "あべ りか"
+  },
+  {
+    "id": "bgm-7556",
+    "name": "山口立花子",
+    "url": "https://bgm.tv/person/7556",
+    "photo": "photos/series/bgm-7556.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/00/c9/7556_prsn_fM2tt.jpg",
+    "roles": [
+      {
+        "name": "百濑莉绪",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山口立花子",
+    "kana": "やまぐち りかこ"
+  },
+  {
+    "id": "bgm-15302",
+    "name": "Machico",
+    "url": "https://bgm.tv/person/15302",
+    "photo": "photos/base/bgm-15302.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4c/db/15302_prsn_WqrqU.jpg",
+    "roles": [
+      {
+        "name": "伊吹翼",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "齐藤真知子",
+    "kana": "さいとう まちこ"
+  },
+  {
+    "id": "bgm-12568",
+    "name": "雨宮天",
+    "url": "https://bgm.tv/person/12568",
+    "photo": "photos/base/bgm-12568.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a2/62/12568_prsn_jLLz4.jpg?r=1693248727",
+    "roles": [
+      {
+        "name": "北泽志保",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "雨宫天",
+    "kana": "あまみや そら"
+  },
+  {
+    "id": "bgm-12822",
+    "name": "近藤唯",
+    "url": "https://bgm.tv/person/12822",
+    "photo": "photos/series/bgm-12822.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7d/b0/12822_prsn_jMxV7.jpg?r=1519213766",
+    "roles": [
+      {
+        "name": "篠宫可怜",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "近藤唯",
+    "kana": "こんどう ゆい"
+  },
+  {
+    "id": "bgm-5724",
+    "name": "渡部恵子",
+    "url": "https://bgm.tv/person/5724",
+    "photo": "photos/series/bgm-5724.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fa/fc/5724_prsn_i0WEY.jpg?r=1490432244",
+    "roles": [
+      {
+        "name": "周防桃子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "渡部惠子",
+    "kana": "わたなべ けいこ"
+  },
+  {
+    "id": "bgm-11247",
+    "name": "諏訪彩花",
+    "url": "https://bgm.tv/person/11247",
+    "photo": "photos/base/bgm-11247.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/58/6d/11247_prsn_LEard.jpg?r=1740112080",
+    "roles": [
+      {
+        "name": "德川茉莉",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "诹访彩花",
+    "kana": "すわ あやか"
+  },
+  {
+    "id": "bgm-10640",
+    "name": "藤井ゆきよ",
+    "url": "https://bgm.tv/person/10640",
+    "photo": "photos/base/bgm-10640.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/06/bf/10640_prsn_0Vzc6.jpg?r=1720965832",
+    "roles": [
+      {
+        "name": "所惠美",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "藤井幸代",
+    "kana": "ふじい ゆきよ"
+  },
+  {
+    "id": "bgm-12356",
+    "name": "末柄里恵",
+    "url": "https://bgm.tv/person/12356",
+    "photo": "photos/series/bgm-12356.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/17/28/12356_prsn_d9MNH.jpg?r=1616511720",
+    "roles": [
+      {
+        "name": "丰川风花",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "末柄里惠",
+    "kana": "すえがら りえ"
+  },
+  {
+    "id": "bgm-20973",
+    "name": "原嶋あかり",
+    "url": "https://bgm.tv/person/20973",
+    "photo": "photos/series/bgm-20973.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/26/e7/20973_prsn_pLpL6.jpg",
+    "roles": [
+      {
+        "name": "中谷育",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原岛明里"
+  },
+  {
+    "id": "bgm-16269",
+    "name": "野村香菜子",
+    "url": "https://bgm.tv/person/16269",
+    "photo": "photos/series/bgm-16269.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0b/fd/16269_prsn_SiZk1.jpg?r=1419177360",
+    "roles": [
+      {
+        "name": "二阶堂千鹤",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "野村香菜子",
+    "kana": "のむら かなこ"
+  },
+  {
+    "id": "bgm-23249",
+    "name": "中村温姫",
+    "url": "https://bgm.tv/person/23249",
+    "photo": "photos/series/bgm-23249.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/35/04/23249_prsn_45pBb.jpg?r=1721826669",
+    "roles": [
+      {
+        "name": "伴田路子",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "中村温姬",
+    "kana": "なかむら あつき"
+  },
+  {
+    "id": "bgm-15901",
+    "name": "桐谷蝶々",
+    "url": "https://bgm.tv/person/15901",
+    "photo": "photos/series/bgm-15901.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d7/2c/15901_prsn_c5C5k.jpg",
+    "roles": [
+      {
+        "name": "宫尾美也",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "桐谷蝶蝶",
+    "kana": "きりたに ちょうちょ"
+  },
+  {
+    "id": "bgm-4421",
+    "name": "茅原実里",
+    "url": "https://bgm.tv/person/4421",
+    "photo": "photos/base/bgm-4421.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3f/bc/4421_prsn_uGz8w.jpg?r=1554891438",
+    "roles": [
+      {
+        "name": "玲音",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "茅原实里",
+    "kana": "ちはら みのり"
+  },
+  {
+    "id": "bgm-11485",
+    "name": "安済知佳",
+    "url": "https://bgm.tv/person/11485",
+    "photo": "photos/base/bgm-11485.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e9/02/11485_prsn_63BEE.jpg?r=1688702458",
+    "roles": [
+      {
+        "name": "青羽美咲",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "安济知佳",
+    "kana": "あんざい ちか"
+  },
+  {
+    "id": "bgm-29215",
+    "name": "香里有佐",
+    "url": "https://bgm.tv/person/29215",
+    "photo": "photos/series/bgm-29215.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/42/b4/29215_prsn_ofZZB.jpg?r=1738230717",
+    "roles": [
+      {
+        "name": "樱守歌织",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "香里有佐",
+    "kana": "こうり ありさ"
+  },
+  {
+    "id": "bgm-23854",
+    "name": "南早紀",
+    "url": "https://bgm.tv/person/23854",
+    "photo": "photos/series/bgm-23854.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/68/23854_prsn_CFjRz.jpg?r=1575102135",
+    "roles": [
+      {
+        "name": "白石紬",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "南早纪",
+    "kana": "みなみ さき"
+  },
+  {
+    "id": "bgm-17491",
+    "name": "高橋李依",
+    "url": "https://bgm.tv/person/17491",
+    "photo": "photos/base/bgm-17491.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/bd/56/17491_prsn_1PkIP.jpg?r=1642506690",
+    "roles": [
+      {
+        "name": "诗花",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高桥李依",
+    "kana": "たかはし りえ"
+  },
+  {
+    "id": "bgm-32253",
+    "name": "杉山里穂",
+    "url": "https://bgm.tv/person/32253",
+    "photo": "photos/series/bgm-32253.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/8a/4a/32253_prsn_226mf.jpg?r=1740106755",
+    "roles": [
+      {
+        "name": "早坂空",
+        "work": "偶像大师 百万现场！剧场时光",
+        "url": "https://bgm.tv/subject/211088/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "杉山里穗",
+    "kana": "すぎやま りほ"
+  },
+  {
+    "id": "bgm-31837",
+    "name": "関根瞳",
+    "url": "https://bgm.tv/person/31837",
+    "photo": "photos/series/bgm-31837.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/62/0e/31837_prsn_j67Hv.jpg?r=1743841471",
+    "roles": [
+      {
+        "name": "樱木真乃",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "关根瞳",
+    "kana": "せきね ひとみ"
+  },
+  {
+    "id": "bgm-26509",
+    "name": "近藤玲奈",
+    "url": "https://bgm.tv/person/26509",
+    "photo": "photos/base/bgm-26509.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/75/81/26509_prsn_q0s6T.jpg",
+    "roles": [
+      {
+        "name": "风野灯织",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "近藤玲奈"
+  },
+  {
+    "id": "bgm-31838",
+    "name": "峯田茉優",
+    "url": "https://bgm.tv/person/31838",
+    "photo": "photos/series/bgm-31838.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e9/12/31838_prsn_zgtUW.jpg?r=1585490605",
+    "roles": [
+      {
+        "name": "八宫巡",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "峰田茉优",
+    "kana": "みねだ まゆ"
+  },
+  {
+    "id": "bgm-12569",
+    "name": "山村響",
+    "url": "https://bgm.tv/person/12569",
+    "photo": "photos/base/bgm-12569.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/df/ce/12569_prsn_EVTkz.jpg?r=1687679505",
+    "roles": [
+      {
+        "name": "七草叶月",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山村响",
+    "kana": "やまむら ひびく"
+  },
+  {
+    "id": "bgm-31831",
+    "name": "菅沼千紗",
+    "url": "https://bgm.tv/person/31831",
+    "photo": "photos/series/bgm-31831.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/9f/a6/31831_prsn_CmAuc.jpg?r=1586170668",
+    "roles": [
+      {
+        "name": "田中摩美美",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "菅沼千纱",
+    "kana": "すがぬま ちさ"
+  },
+  {
+    "id": "bgm-10835",
+    "name": "結名美月",
+    "url": "https://bgm.tv/person/10835",
+    "photo": "photos/series/bgm-10835.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/79/6d/10835_prsn_UOAB9.jpg?r=1743841344",
+    "roles": [
+      {
+        "name": "幽谷雾子",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "结名美月",
+    "kana": "ゆいな みづき"
+  },
+  {
+    "id": "bgm-20438",
+    "name": "礒部花凜",
+    "url": "https://bgm.tv/person/20438",
+    "photo": "photos/series/bgm-20438.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1e/54/20438_prsn_OGlKo.jpg",
+    "roles": [
+      {
+        "name": "月冈恋钟",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "礒部花凛",
+    "kana": "いそべ かりん"
+  },
+  {
+    "id": "bgm-31871",
+    "name": "成海瑠奈",
+    "url": "https://bgm.tv/person/31871",
+    "photo": "photos/series/bgm-31871.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/00/f1/31871_prsn_4e24S.jpg?r=1597888740",
+    "roles": [
+      {
+        "name": "三峰结华",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "成海瑠奈",
+    "kana": "なるみ るな"
+  },
+  {
+    "id": "bgm-44359",
+    "name": "希水しお",
+    "url": "https://bgm.tv/person/44359",
+    "photo": "photos/series/bgm-44359.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e6/8e/44359_prsn_909u1.jpg",
+    "roles": [
+      {
+        "name": "三峰结华",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "希水汐",
+    "kana": "きすい しお"
+  },
+  {
+    "id": "bgm-31872",
+    "name": "八巻アンナ",
+    "url": "https://bgm.tv/person/31872",
+    "photo": "photos/series/bgm-31872.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/33/1f/31872_prsn_pDOss.jpg?r=1518614756",
+    "roles": [
+      {
+        "name": "白濑咲耶",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "八卷安奈",
+    "kana": "やまき あんな"
+  },
+  {
+    "id": "bgm-22651",
+    "name": "芝崎典子",
+    "url": "https://bgm.tv/person/22651",
+    "photo": "photos/series/bgm-22651.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7d/c3/22651_prsn_8X787.jpg?r=1743840757",
+    "roles": [
+      {
+        "name": "桑山千雪",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "芝崎典子",
+    "kana": "しばさき のりこ"
+  },
+  {
+    "id": "bgm-26044",
+    "name": "黒木ほの香",
+    "url": "https://bgm.tv/person/26044",
+    "photo": "photos/series/bgm-26044.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/09/76/26044_prsn_8VVW2.jpg?r=1597888814",
+    "roles": [
+      {
+        "name": "大崎甘奈",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "黑木穗乃香",
+    "kana": "くろき ほのか"
+  },
+  {
+    "id": "bgm-23746",
+    "name": "前川涼子",
+    "url": "https://bgm.tv/person/23746",
+    "photo": "photos/series/bgm-23746.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4e/75/23746_prsn_hzk7a.jpg?r=1551440479",
+    "roles": [
+      {
+        "name": "大崎甜花",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "前川凉子",
+    "kana": "まえかわ りょうこ"
+  },
+  {
+    "id": "bgm-31411",
+    "name": "河野ひより",
+    "url": "https://bgm.tv/person/31411",
+    "photo": "photos/series/bgm-31411.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/55/6a/31411_prsn_C0BAL.jpg",
+    "roles": [
+      {
+        "name": "小宫果穗",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "河野日和",
+    "kana": "こうの ひより"
+  },
+  {
+    "id": "bgm-18600",
+    "name": "白石晴香",
+    "url": "https://bgm.tv/person/18600",
+    "photo": "photos/base/bgm-18600.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a9/6f/18600_prsn_LGgtC.jpg?r=1585323843",
+    "roles": [
+      {
+        "name": "园田智代子",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "白石晴香",
+    "kana": "しらいし はるか"
+  },
+  {
+    "id": "bgm-32091",
+    "name": "丸岡和佳奈",
+    "url": "https://bgm.tv/person/32091",
+    "photo": "photos/series/bgm-32091.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/db/09/32091_prsn_ZgFGf.jpg?r=1740120027",
+    "roles": [
+      {
+        "name": "杜野凛世",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "丸冈和佳奈",
+    "kana": "まるおか わかな"
+  },
+  {
+    "id": "bgm-32092",
+    "name": "永井真里子",
+    "url": "https://bgm.tv/person/32092",
+    "photo": "photos/series/bgm-32092.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3d/61/32092_prsn_nwmKM.jpg?r=1616511568",
+    "roles": [
+      {
+        "name": "西城树里",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "永井真里子",
+    "kana": "ながい まりこ"
+  },
+  {
+    "id": "bgm-32093",
+    "name": "涼本あきほ",
+    "url": "https://bgm.tv/person/32093",
+    "photo": "photos/series/bgm-32093.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/36/e4/32093_prsn_3S4aH.jpg?r=1689687786",
+    "roles": [
+      {
+        "name": "有栖川夏叶",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "凉本秋穗",
+    "kana": "すずもと あきほ"
+  },
+  {
+    "id": "bgm-32858",
+    "name": "田中有紀",
+    "url": "https://bgm.tv/person/32858",
+    "photo": "photos/series/bgm-32858.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1c/7d/32858_prsn_6sCZn.jpg?r=1743841184",
+    "roles": [
+      {
+        "name": "芹泽朝阳",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田中有纪",
+    "kana": "たなか ゆき"
+  },
+  {
+    "id": "bgm-23544",
+    "name": "北原沙弥香",
+    "url": "https://bgm.tv/person/23544",
+    "photo": "photos/series/bgm-23544.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/42/cd/23544_prsn_d4724.jpg?r=1749836857",
+    "roles": [
+      {
+        "name": "和泉爱依",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "北原沙弥香",
+    "kana": "きたはら さやか"
+  },
+  {
+    "id": "bgm-33324",
+    "name": "幸村恵理",
+    "url": "https://bgm.tv/person/33324",
+    "photo": "photos/series/bgm-33324.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e8/9d/33324_prsn_Y0BBj.jpg?r=1749320155",
+    "roles": [
+      {
+        "name": "黛冬优子",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "幸村惠理",
+    "kana": "ゆきむら えり"
+  },
+  {
+    "id": "bgm-15787",
+    "name": "和久井優",
+    "url": "https://bgm.tv/person/15787",
+    "photo": "photos/series/bgm-15787.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/5e/50/15787_prsn_Izsd3.jpg?r=1749983739",
+    "roles": [
+      {
+        "name": "浅仓透",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "和久井优",
+    "kana": "わくい ゆう"
+  },
+  {
+    "id": "bgm-37194",
+    "name": "土屋李央",
+    "url": "https://bgm.tv/person/37194",
+    "photo": "photos/series/bgm-37194.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/66/68/37194_prsn_D3wy3.jpg?r=1723642952",
+    "roles": [
+      {
+        "name": "樋口圆香",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "土屋李央",
+    "kana": "つちや りお"
+  },
+  {
+    "id": "bgm-37193",
+    "name": "田嶌紗蘭",
+    "url": "https://bgm.tv/person/37193",
+    "photo": "photos/series/bgm-37193.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/15/b3/37193_prsn_t44d1.jpg",
+    "roles": [
+      {
+        "name": "福丸小丝",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田岛纱兰",
+    "kana": "たじま さらん"
+  },
+  {
+    "id": "bgm-32164",
+    "name": "岡咲美保",
+    "url": "https://bgm.tv/person/32164",
+    "photo": "photos/base/bgm-32164.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2d/20/32164_prsn_lP84q.jpg?r=1709906063",
+    "roles": [
+      {
+        "name": "市川雏菜",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "冈咲美保",
+    "kana": "おかさき みほ"
+  },
+  {
+    "id": "bgm-41364",
+    "name": "紫月杏朱彩",
+    "url": "https://bgm.tv/person/41364",
+    "photo": "photos/series/bgm-41364.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/41/77/41364_prsn_0Ux4X.jpg?r=1616572618",
+    "roles": [
+      {
+        "name": "七草日花",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "紫月杏朱彩",
+    "kana": "しづき あずさ"
+  },
+  {
+    "id": "bgm-35912",
+    "name": "山根綺",
+    "url": "https://bgm.tv/person/35912",
+    "photo": "photos/base/bgm-35912.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f4/05/35912_prsn_Ba2b8.jpg",
+    "roles": [
+      {
+        "name": "绯田美琴",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山根绮",
+    "kana": "やまね あや"
+  },
+  {
+    "id": "bgm-41365",
+    "name": "川口莉奈",
+    "url": "https://bgm.tv/person/41365",
+    "photo": "photos/series/bgm-41365.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/48/1f/41365_prsn_F0RRZ.jpg?r=1723864344",
+    "roles": [
+      {
+        "name": "斑鸠露卡",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "川口莉奈",
+    "kana": "かわぐち りな"
+  },
+  {
+    "id": "bgm-40345",
+    "name": "三川華月",
+    "url": "https://bgm.tv/person/40345",
+    "photo": "photos/series/bgm-40345.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7e/a0/40345_prsn_58kNK.jpg?r=1728907687",
+    "roles": [
+      {
+        "name": "铃木羽那",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "三川华月",
+    "kana": "みかわ はるな"
+  },
+  {
+    "id": "bgm-57799",
+    "name": "小澤麗那",
+    "url": "https://bgm.tv/person/57799",
+    "photo": "photos/series/bgm-57799.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b5/ec/57799_prsn_oe8zw.jpg",
+    "roles": [
+      {
+        "name": "郁田阳希",
+        "work": "偶像大师 闪耀色彩",
+        "url": "https://bgm.tv/subject/236488/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小泽丽那",
+    "kana": "おざわ れな"
+  },
+  {
+    "id": "bgm-61857",
+    "name": "長月あおい",
+    "url": "https://bgm.tv/person/61857",
+    "photo": "photos/series/bgm-61857.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/29/1d/61857_prsn_x1624.jpg",
+    "roles": [
+      {
+        "name": "花海咲季",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "长月葵"
+  },
+  {
+    "id": "bgm-52424",
+    "name": "小鹿なお",
+    "url": "https://bgm.tv/person/52424",
+    "photo": "photos/series/bgm-52424.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f8/41/52424_prsn_bP9pF.jpg",
+    "roles": [
+      {
+        "name": "月村手毬",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小鹿奈绪",
+    "kana": "おじか なお"
+  },
+  {
+    "id": "bgm-36044",
+    "name": "飯田ヒカル",
+    "url": "https://bgm.tv/person/36044",
+    "photo": "photos/series/bgm-36044.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/00/2c/36044_prsn_Jirva.jpg?r=1730116453",
+    "roles": [
+      {
+        "name": "藤田言音",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "饭田光",
+    "kana": "いいだ ひかる"
+  },
+  {
+    "id": "bgm-63120",
+    "name": "七瀬つむぎ",
+    "url": "https://bgm.tv/person/63120",
+    "photo": "photos/series/bgm-63120.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0e/4e/63120_prsn_L2dw4.jpg",
+    "roles": [
+      {
+        "name": "有村麻央",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "七濑䌷",
+    "kana": "Tsumugi Nanase"
+  },
+  {
+    "id": "bgm-62700",
+    "name": "花岩香奈",
+    "url": "https://bgm.tv/person/62700",
+    "photo": "photos/series/bgm-62700.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e9/ef/62700_prsn_C52qt.jpg",
+    "roles": [
+      {
+        "name": "葛城莉莉娅",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "花岩香奈",
+    "kana": "ハナイワ カナ"
+  },
+  {
+    "id": "bgm-62965",
+    "name": "伊藤舞音",
+    "url": "https://bgm.tv/person/62965",
+    "photo": "photos/series/bgm-62965.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3a/e5/62965_prsn_nRZKZ.jpg",
+    "roles": [
+      {
+        "name": "仓本千奈",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "伊藤舞音"
+  },
+  {
+    "id": "bgm-62253",
+    "name": "湊みや",
+    "url": "https://bgm.tv/person/62253",
+    "photo": "photos/series/bgm-62253.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/49/f4/62253_prsn_tp45F.jpg?r=1710942795",
+    "roles": [
+      {
+        "name": "紫云清夏",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "凑美也",
+    "kana": "ミナト ミヤ"
+  },
+  {
+    "id": "bgm-62494",
+    "name": "川村玲奈",
+    "url": "https://bgm.tv/person/62494",
+    "photo": "photos/series/bgm-62494.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/3a/60/62494_prsn_XXCrr.jpg",
+    "roles": [
+      {
+        "name": "筱泽广",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "川村玲奈",
+    "kana": "かわむら れいな"
+  },
+  {
+    "id": "bgm-38103",
+    "name": "薄井友里",
+    "url": "https://bgm.tv/person/38103",
+    "photo": "photos/series/bgm-38103.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/36/78/38103_prsn_aNjmM.jpg?r=1749825869",
+    "roles": [
+      {
+        "name": "姬崎莉波",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "薄井友里",
+    "kana": "うすい ゆり"
+  },
+  {
+    "id": "bgm-19606",
+    "name": "古賀葵",
+    "url": "https://bgm.tv/person/19606",
+    "photo": "photos/base/bgm-19606.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/39/93/19606_prsn_TEs83.jpg?r=1576158151",
+    "roles": [
+      {
+        "name": "根绪亚纱里",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "古贺葵",
+    "kana": "こが あおい"
+  },
+  {
+    "id": "bgm-63623",
+    "name": "陽高真白",
+    "url": "https://bgm.tv/person/63623",
+    "photo": "photos/series/bgm-63623.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/46/58/63623_prsn_u61Mm.jpg",
+    "roles": [
+      {
+        "name": "十王星南",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "阳高真白"
+  },
+  {
+    "id": "bgm-34472",
+    "name": "春咲暖",
+    "url": "https://bgm.tv/person/34472",
+    "photo": "photos/series/bgm-34472.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/96/05/34472_prsn_2K0Qw.jpg",
+    "roles": [
+      {
+        "name": "秦谷美铃",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "春咲暖",
+    "kana": "はるさき のん"
+  },
+  {
+    "id": "bgm-55275",
+    "name": "松田彩音",
+    "url": "https://bgm.tv/person/55275",
+    "photo": "photos/series/bgm-55275.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/88/ae/55275_prsn_b0Li2.jpg",
+    "roles": [
+      {
+        "name": "花海佑芽",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "松田彩音",
+    "kana": "まつだ あやね"
+  },
+  {
+    "id": "bgm-67539",
+    "name": "村田綾香",
+    "url": "https://bgm.tv/person/67539",
+    "photo": "photos/series/bgm-67539.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ec/9f/67539_prsn_ttJsW.jpg",
+    "roles": [
+      {
+        "name": "真城优",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "村田绫香",
+    "kana": "むらた あやか"
+  },
+  {
+    "id": "bgm-69791",
+    "name": "天音ゆかり",
+    "url": "https://bgm.tv/person/69791",
+    "photo": "photos/series/bgm-69791.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f6/5a/69791_prsn_S4AOZ.jpg?r=1731755697",
+    "roles": [
+      {
+        "name": "雨夜燕",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "天音由香里"
+  },
+  {
+    "id": "bgm-70333",
+    "name": "浅見香月",
+    "url": "https://bgm.tv/person/70333",
+    "photo": "photos/series/bgm-70333.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/84/5f/70333_prsn_J3UU8.jpg",
+    "roles": [
+      {
+        "name": "贺阳燐羽",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "浅见香月",
+    "kana": "あさみ かづき"
+  },
+  {
+    "id": "bgm-20215",
+    "name": "若井友希",
+    "url": "https://bgm.tv/person/20215",
+    "photo": "photos/series/bgm-20215.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/68/46/20215_prsn_5ibVu.jpg?r=1708184137",
+    "roles": [
+      {
+        "name": "蓝井抚子",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "若井友希",
+    "kana": "わかい ゆうき"
+  },
+  {
+    "id": "bgm-13683",
+    "name": "田中美海",
+    "url": "https://bgm.tv/person/13683",
+    "photo": "photos/base/bgm-13683.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/48/28/13683_prsn_zDFkN.jpg?r=1693281513",
+    "roles": [
+      {
+        "name": "白草四音",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田中美海",
+    "kana": "たなか みなみ"
+  },
+  {
+    "id": "bgm-10035",
+    "name": "芹澤優",
+    "url": "https://bgm.tv/person/10035",
+    "photo": "photos/base/bgm-10035.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/73/98/10035_prsn_czi9z.jpg?r=1688802903",
+    "roles": [
+      {
+        "name": "白草月花",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "芹泽优",
+    "kana": "せりざわ ゆう"
+  },
+  {
+    "id": "bgm-82147",
+    "name": "安倍彩野夏",
+    "url": "https://bgm.tv/person/82147",
+    "photo": "photos/series/bgm-82147.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/87/ac/82147_prsn_2DIiq.jpg",
+    "roles": [
+      {
+        "name": "氷渡香名江",
+        "work": "学园偶像大师",
+        "url": "https://bgm.tv/subject/482314/characters",
+        "book": "imas"
+      }
+    ],
+    "kana": "あべ さやか"
+  },
+  {
+    "id": "bgm-5208",
+    "name": "五十嵐裕美",
+    "url": "https://bgm.tv/person/5208",
+    "photo": "photos/base/bgm-5208.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c9/64/5208_prsn_i70jj.jpg",
+    "roles": [
+      {
+        "name": "双叶杏",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "五十岚裕美",
+    "kana": "いがらし ひろみ"
+  },
+  {
+    "id": "bgm-4895",
+    "name": "早見沙織",
+    "url": "https://bgm.tv/person/4895",
+    "photo": "photos/base/bgm-4895.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a6/95/4895_prsn_M2Nm0.jpg?r=1675243522",
+    "roles": [
+      {
+        "name": "高垣枫",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "早见沙织",
+    "kana": "はやみ さおり"
+  },
+  {
+    "id": "bgm-14780",
+    "name": "福原綾香",
+    "url": "https://bgm.tv/person/14780",
+    "photo": "photos/series/bgm-14780.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c9/34/14780_prsn_fLs2s.jpg",
+    "roles": [
+      {
+        "name": "涩谷凛",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "福原绫香",
+    "kana": "ふくはら あやか"
+  },
+  {
+    "id": "bgm-6724",
+    "name": "内田真礼",
+    "url": "https://bgm.tv/person/6724",
+    "photo": "photos/base/bgm-6724.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4c/23/6724_prsn_DIyje.jpg?r=1738653463",
+    "roles": [
+      {
+        "name": "神崎兰子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "内田真礼",
+    "kana": "うちだ まあや"
+  },
+  {
+    "id": "bgm-5192",
+    "name": "原紗友里",
+    "url": "https://bgm.tv/person/5192",
+    "photo": "photos/series/bgm-5192.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b5/91/5192_prsn_Y6vwF.jpg?r=1595854480",
+    "roles": [
+      {
+        "name": "本田未央",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原纱友里",
+    "kana": "はら さゆり"
+  },
+  {
+    "id": "bgm-7359",
+    "name": "松嵜麗",
+    "url": "https://bgm.tv/person/7359",
+    "photo": "photos/series/bgm-7359.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/29/e1/7359_prsn_wzP1z.jpg",
+    "roles": [
+      {
+        "name": "诸星琪拉莉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "松嵜丽",
+    "kana": "まつざき れい"
+  },
+  {
+    "id": "bgm-10878",
+    "name": "大空直美",
+    "url": "https://bgm.tv/person/10878",
+    "photo": "photos/base/bgm-10878.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2b/15/10878_prsn_0F1Km.jpg?r=1542263067",
+    "roles": [
+      {
+        "name": "绪方智绘里",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "大空直美",
+    "kana": "おおぞら なおみ"
+  },
+  {
+    "id": "bgm-14781",
+    "name": "青木瑠璃子",
+    "url": "https://bgm.tv/person/14781",
+    "photo": "photos/series/bgm-14781.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d9/c4/14781_prsn_gI799.jpg",
+    "roles": [
+      {
+        "name": "多田李衣菜",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "青木琉璃子",
+    "kana": "あおき るりこ"
+  },
+  {
+    "id": "bgm-7147",
+    "name": "山本希望",
+    "url": "https://bgm.tv/person/7147",
+    "photo": "photos/base/bgm-7147.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f1/84/7147_prsn_G6Zb1.jpg",
+    "roles": [
+      {
+        "name": "城崎莉嘉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山本希望",
+    "kana": "やまもと のぞみ"
+  },
+  {
+    "id": "bgm-6706",
+    "name": "大坪由佳",
+    "url": "https://bgm.tv/person/6706",
+    "photo": "photos/base/bgm-6706.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/55/4b/6706_prsn_55NH1.jpg",
+    "roles": [
+      {
+        "name": "三村加奈子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "大坪由佳",
+    "kana": "おおつぼ ゆか"
+  },
+  {
+    "id": "bgm-7302",
+    "name": "高森奈津美",
+    "url": "https://bgm.tv/person/7302",
+    "photo": "photos/base/bgm-7302.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/01/4a/7302_prsn_V44Vn.jpg",
+    "roles": [
+      {
+        "name": "前川未来",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高森奈津美",
+    "kana": "たかもり なつみ"
+  },
+  {
+    "id": "bgm-13199",
+    "name": "佳村はるか",
+    "url": "https://bgm.tv/person/13199",
+    "photo": "photos/base/bgm-13199.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/12/f1/13199_prsn_i1Bqi.jpg?r=1556676800",
+    "roles": [
+      {
+        "name": "城崎美嘉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "佳村遥",
+    "kana": "よしむら はるか"
+  },
+  {
+    "id": "bgm-8494",
+    "name": "金子有希",
+    "url": "https://bgm.tv/person/8494",
+    "photo": "photos/series/bgm-8494.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d7/ae/8494_prsn_6iRk9.jpg",
+    "roles": [
+      {
+        "name": "高森蓝子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "金子有希",
+    "kana": "かねこ　 ゆうき"
+  },
+  {
+    "id": "bgm-7297",
+    "name": "赤﨑千夏",
+    "url": "https://bgm.tv/person/7297",
+    "photo": "photos/base/bgm-7297.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/18/51/7297_prsn_9Dfe9.jpg?r=1496038723",
+    "roles": [
+      {
+        "name": "日野茜",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "赤崎千夏",
+    "kana": "あかさき ちなつ"
+  },
+  {
+    "id": "bgm-5206",
+    "name": "原田ひとみ",
+    "url": "https://bgm.tv/person/5206",
+    "photo": "photos/base/bgm-5206.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/02/2d/5206_prsn_LxV5Y.jpg?r=1740106109",
+    "roles": [
+      {
+        "name": "十时爱梨",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原田瞳",
+    "kana": "はらだ ひとみ"
+  },
+  {
+    "id": "bgm-5228",
+    "name": "竹達彩奈",
+    "url": "https://bgm.tv/person/5228",
+    "photo": "photos/base/bgm-5228.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2b/7b/5228_prsn_tIY4W.jpg?r=1718206051",
+    "roles": [
+      {
+        "name": "舆水幸子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "竹达彩奈",
+    "kana": "たけたつ あやな"
+  },
+  {
+    "id": "bgm-14610",
+    "name": "立花理香",
+    "url": "https://bgm.tv/person/14610",
+    "photo": "photos/series/bgm-14610.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a1/dd/14610_prsn_vL0UJ.jpg?r=1619155169",
+    "roles": [
+      {
+        "name": "小早川纱枝",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "立花理香",
+    "kana": "たちばな りか"
+  },
+  {
+    "id": "bgm-14201",
+    "name": "杜野まこ",
+    "url": "https://bgm.tv/person/14201",
+    "photo": "photos/series/bgm-14201.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ce/94/14201_prsn_hrj30.jpg",
+    "roles": [
+      {
+        "name": "姬川友纪",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "杜野真子",
+    "kana": "もりの まこ"
+  },
+  {
+    "id": "bgm-13685",
+    "name": "山下七海",
+    "url": "https://bgm.tv/person/13685",
+    "photo": "photos/series/bgm-13685.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f6/1e/13685_prsn_a0rWj.jpg?r=1595137103",
+    "roles": [
+      {
+        "name": "大槻唯",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "山下七海",
+    "kana": "やました ななみ"
+  },
+  {
+    "id": "bgm-14554",
+    "name": "下地紫野",
+    "url": "https://bgm.tv/person/14554",
+    "photo": "photos/base/bgm-14554.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/83/4a/14554_prsn_xALii.jpg",
+    "roles": [
+      {
+        "name": "中野有香",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "下地紫野",
+    "kana": "しもじ しの"
+  },
+  {
+    "id": "bgm-17981",
+    "name": "藤田茜",
+    "url": "https://bgm.tv/person/17981",
+    "photo": "photos/base/bgm-17981.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a4/de/17981_prsn_gMWIZ.jpg?r=1616944577",
+    "roles": [
+      {
+        "name": "水本紫",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "藤田茜",
+    "kana": "ふじた あかね"
+  },
+  {
+    "id": "bgm-17982",
+    "name": "都丸ちよ",
+    "url": "https://bgm.tv/person/17982",
+    "photo": "photos/series/bgm-17982.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/95/54/17982_prsn_4YmMe.jpg?r=1626172690",
+    "roles": [
+      {
+        "name": "椎名法子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "都丸千代",
+    "kana": "とまる ちよ"
+  },
+  {
+    "id": "bgm-4670",
+    "name": "佐藤利奈",
+    "url": "https://bgm.tv/person/4670",
+    "photo": "photos/base/bgm-4670.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1b/b3/4670_prsn_ggUMV.jpg?r=1479691446",
+    "roles": [
+      {
+        "name": "千川千寻",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "佐藤利奈",
+    "kana": "さとう りな"
+  },
+  {
+    "id": "bgm-12484",
+    "name": "松井恵理子",
+    "url": "https://bgm.tv/person/12484",
+    "photo": "photos/series/bgm-12484.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c3/d0/12484_prsn_hJ94P.jpg",
+    "roles": [
+      {
+        "name": "神谷奈绪",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "松井惠理子",
+    "kana": "まつい えりこ"
+  },
+  {
+    "id": "bgm-6209",
+    "name": "渕上舞",
+    "url": "https://bgm.tv/person/6209",
+    "photo": "photos/base/bgm-6209.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/71/8e/6209_prsn_5nWgI.jpg?r=1538490617",
+    "roles": [
+      {
+        "name": "北条加莲",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "渊上舞",
+    "kana": "ふちがみ まい"
+  },
+  {
+    "id": "bgm-4703",
+    "name": "牧野由依",
+    "url": "https://bgm.tv/person/4703",
+    "photo": "photos/base/bgm-4703.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f9/fb/4703_prsn_kwwgK.jpg",
+    "roles": [
+      {
+        "name": "佐久间麻由",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "牧野由依",
+    "kana": "まきの ゆい"
+  },
+  {
+    "id": "bgm-7185",
+    "name": "安野希世乃",
+    "url": "https://bgm.tv/person/7185",
+    "photo": "photos/base/bgm-7185.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/6f/7f/7185_prsn_ct6ST.jpg?r=1733569204",
+    "roles": [
+      {
+        "name": "木村夏树",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "安野希世乃",
+    "kana": "やすの きよの"
+  },
+  {
+    "id": "bgm-8990",
+    "name": "桜咲千依",
+    "url": "https://bgm.tv/person/8990",
+    "photo": "photos/base/bgm-8990.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ca/fc/8990_prsn_65d9t.jpg",
+    "roles": [
+      {
+        "name": "白坂小梅",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "樱咲千依",
+    "kana": "おうさき ちよ"
+  },
+  {
+    "id": "bgm-5736",
+    "name": "津田美波",
+    "url": "https://bgm.tv/person/5736",
+    "photo": "photos/base/bgm-5736.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b8/b0/5736_prsn_6MaTt.jpg?r=1705471478",
+    "roles": [
+      {
+        "name": "小日向美穗",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "津田美波",
+    "kana": "つだ みなみ"
+  },
+  {
+    "id": "bgm-6846",
+    "name": "三宅麻理恵",
+    "url": "https://bgm.tv/person/6846",
+    "photo": "photos/base/bgm-6846.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/28/0b/6846_prsn_94Y5o.jpg",
+    "roles": [
+      {
+        "name": "安部菜菜",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "三宅麻理惠",
+    "kana": "みやけ まりえ"
+  },
+  {
+    "id": "bgm-15805",
+    "name": "木村珠莉",
+    "url": "https://bgm.tv/person/15805",
+    "photo": "photos/base/bgm-15805.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/8d/7c/15805_prsn_HMR55.jpg",
+    "roles": [
+      {
+        "name": "相叶夕美",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "木村珠莉",
+    "kana": "きむら じゅり"
+  },
+  {
+    "id": "bgm-13866",
+    "name": "原優子",
+    "url": "https://bgm.tv/person/13866",
+    "photo": "photos/series/bgm-13866.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/05/95/13866_prsn_1F9R5.jpg?r=1618644970",
+    "roles": [
+      {
+        "name": "向井拓海",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原优子",
+    "kana": "はら ゆうこ"
+  },
+  {
+    "id": "bgm-11523",
+    "name": "久野美咲",
+    "url": "https://bgm.tv/person/11523",
+    "photo": "photos/base/bgm-11523.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/57/d9/11523_prsn_YfJJj.jpg?r=1664735208",
+    "roles": [
+      {
+        "name": "市原仁奈",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "久野美咲",
+    "kana": "くの みさき"
+  },
+  {
+    "id": "bgm-13200",
+    "name": "伊達朱里紗",
+    "url": "https://bgm.tv/person/13200",
+    "photo": "photos/series/bgm-13200.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/19/35/13200_prsn_AKvzA.jpg?r=1740119811",
+    "roles": [
+      {
+        "name": "难波笑美",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "伊达朱里纱",
+    "kana": "だて ありさ"
+  },
+  {
+    "id": "bgm-14921",
+    "name": "田澤茉純",
+    "url": "https://bgm.tv/person/14921",
+    "photo": "photos/series/bgm-14921.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/93/3c/14921_prsn_WL01S.jpg?r=1575893782",
+    "roles": [
+      {
+        "name": "滨口菖蒲",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田泽茉纯",
+    "kana": "たざわ ますみ"
+  },
+  {
+    "id": "bgm-3873",
+    "name": "田中敦子",
+    "url": "https://bgm.tv/person/3873",
+    "photo": "photos/base/bgm-3873.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/6e/af/3873_prsn_1lUVv.jpg?r=1725375926",
+    "roles": [
+      {
+        "name": "美城常务",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田中敦子（声优）",
+    "kana": "たなかあつこ"
+  },
+  {
+    "id": "bgm-16233",
+    "name": "髙野麻美",
+    "url": "https://bgm.tv/person/16233",
+    "photo": "photos/series/bgm-16233.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/5c/27/16233_prsn_A243a.jpg?r=1608449724",
+    "roles": [
+      {
+        "name": "宫本芙蕾德莉卡",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高野麻美",
+    "kana": "たかの あさみ"
+  },
+  {
+    "id": "bgm-10887",
+    "name": "M・A・O",
+    "url": "https://bgm.tv/person/10887",
+    "photo": "photos/base/bgm-10887.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/93/10887_prsn_q7Vnh.jpg?r=1692450821",
+    "roles": [
+      {
+        "name": "鹭泽文香",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "市道真央",
+    "kana": "いちみち まお"
+  },
+  {
+    "id": "bgm-13177",
+    "name": "照井春佳",
+    "url": "https://bgm.tv/person/13177",
+    "photo": "photos/base/bgm-13177.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/41/87/13177_prsn_Zomq0.jpg?r=1512661684",
+    "roles": [
+      {
+        "name": "樱井桃华",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "照井春佳",
+    "kana": "てるい はるか"
+  },
+  {
+    "id": "bgm-7075",
+    "name": "佐藤亜美菜",
+    "url": "https://bgm.tv/person/7075",
+    "photo": "photos/series/bgm-7075.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ab/6c/7075_prsn_nYYYV.jpg",
+    "roles": [
+      {
+        "name": "橘爱丽丝",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "佐藤亚美菜",
+    "kana": "さとう あみな"
+  },
+  {
+    "id": "bgm-9356",
+    "name": "千菅春香",
+    "url": "https://bgm.tv/person/9356",
+    "photo": "photos/base/bgm-9356.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a4/15/9356_prsn_75v6E.jpg",
+    "roles": [
+      {
+        "name": "松永凉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "千菅春香",
+    "kana": "ちすが はるか"
+  },
+  {
+    "id": "bgm-9977",
+    "name": "飯田友子",
+    "url": "https://bgm.tv/person/9977",
+    "photo": "photos/series/bgm-9977.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e3/48/9977_prsn_00jzp.jpg?r=1608448417",
+    "roles": [
+      {
+        "name": "速水奏",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "饭田友子",
+    "kana": "いいだ ゆうこ"
+  },
+  {
+    "id": "bgm-19804",
+    "name": "金子真由美",
+    "url": "https://bgm.tv/person/19804",
+    "photo": "photos/series/bgm-19804.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c3/73/19804_prsn_UX3yb.jpg?r=1608449296",
+    "roles": [
+      {
+        "name": "藤本里奈",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "金子真由美",
+    "kana": "かねこ まゆみ"
+  },
+  {
+    "id": "bgm-19805",
+    "name": "藍原ことみ",
+    "url": "https://bgm.tv/person/19805",
+    "photo": "photos/series/bgm-19805.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f0/fa/19805_prsn_D3T67.jpg?r=1743929129",
+    "roles": [
+      {
+        "name": "一之濑志希",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "蓝原琴美",
+    "kana": "あいはら ことみ"
+  },
+  {
+    "id": "bgm-19807",
+    "name": "長島光那",
+    "url": "https://bgm.tv/person/19807",
+    "photo": "photos/series/bgm-19807.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/5f/f8/19807_prsn_Y4zkQ.jpg?r=1743928674",
+    "roles": [
+      {
+        "name": "上条春菜",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "长岛光那",
+    "kana": "ながしま みな"
+  },
+  {
+    "id": "bgm-13448",
+    "name": "田辺留依",
+    "url": "https://bgm.tv/person/13448",
+    "photo": "photos/series/bgm-13448.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/a9/60/13448_prsn_603fU.jpg",
+    "roles": [
+      {
+        "name": "荒木比奈",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "田边留依",
+    "kana": "たなべ るい"
+  },
+  {
+    "id": "bgm-15780",
+    "name": "今井麻夏",
+    "url": "https://bgm.tv/person/15780",
+    "photo": "photos/series/bgm-15780.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0b/71/15780_prsn_0LolD.jpg",
+    "roles": [
+      {
+        "name": "佐佐木千枝",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "今井麻夏",
+    "kana": "いまい あさか"
+  },
+  {
+    "id": "bgm-19808",
+    "name": "春瀬なつみ",
+    "url": "https://bgm.tv/person/19808",
+    "photo": "photos/series/bgm-19808.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/96/eb/19808_prsn_luu17.jpg?r=1738769269",
+    "roles": [
+      {
+        "name": "龙崎薰",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "春濑夏美",
+    "kana": "はるせ なつみ"
+  },
+  {
+    "id": "bgm-14259",
+    "name": "鈴木絵理",
+    "url": "https://bgm.tv/person/14259",
+    "photo": "photos/series/bgm-14259.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/6e/8a/14259_prsn_Hb4sa.jpg?r=1689739914",
+    "roles": [
+      {
+        "name": "堀裕子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "铃木绘理",
+    "kana": "すずき えり"
+  },
+  {
+    "id": "bgm-13198",
+    "name": "松田颯水",
+    "url": "https://bgm.tv/person/13198",
+    "photo": "photos/series/bgm-13198.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2e/f6/13198_prsn_SYvY8.jpg",
+    "roles": [
+      {
+        "name": "星辉子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "松田飒水",
+    "kana": "まつだ さつみ"
+  },
+  {
+    "id": "bgm-19806",
+    "name": "ルゥティン",
+    "url": "https://bgm.tv/person/19806",
+    "photo": "photos/series/bgm-19806.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/70/60/19806_prsn_XpxA4.jpg?r=1718259628",
+    "roles": [
+      {
+        "name": "盐见周子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "卢婷",
+    "kana": "ルゥ ティン"
+  },
+  {
+    "id": "bgm-19353",
+    "name": "和氣あず未",
+    "url": "https://bgm.tv/person/19353",
+    "photo": "photos/base/bgm-19353.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/ea/19353_prsn_AJuZS.jpg?r=1687968758",
+    "roles": [
+      {
+        "name": "片桐早苗",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "和气杏未",
+    "kana": "わき あずみ"
+  },
+  {
+    "id": "bgm-7575",
+    "name": "種﨑敦美",
+    "url": "https://bgm.tv/person/7575",
+    "photo": "photos/base/bgm-7575.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/7a/a7/7575_prsn_8TJlL.jpg?r=1671262190",
+    "roles": [
+      {
+        "name": "五十岚响子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "种崎敦美",
+    "kana": "たねざき あつみ"
+  },
+  {
+    "id": "bgm-31773",
+    "name": "安齋由香里",
+    "url": "https://bgm.tv/person/31773",
+    "photo": "photos/series/bgm-31773.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/02/9e/31773_prsn_pD9y1.jpg?r=1737363553",
+    "roles": [
+      {
+        "name": "西园寺琴歌",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "安斋由香里",
+    "kana": "あんざい ゆかり"
+  },
+  {
+    "id": "bgm-19887",
+    "name": "のぐちゆり",
+    "url": "https://bgm.tv/person/19887",
+    "photo": "photos/series/bgm-19887.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/ae/3d/19887_prsn_QHZhT.jpg",
+    "roles": [
+      {
+        "name": "及川雫",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "野口百合",
+    "kana": "のぐち ゆり"
+  },
+  {
+    "id": "bgm-32946",
+    "name": "生田輝",
+    "url": "https://bgm.tv/person/32946",
+    "photo": "photos/series/bgm-32946.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/1c/16/32946_prsn_ESqTQ.jpg?r=1732870814",
+    "roles": [
+      {
+        "name": "娜塔莉亚",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "生田辉",
+    "kana": "いくた てる"
+  },
+  {
+    "id": "bgm-35526",
+    "name": "中澤ミナ",
+    "url": "https://bgm.tv/person/35526",
+    "photo": "photos/series/bgm-35526.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/17/40/35526_prsn_BBVuw.jpg?r=1569336167",
+    "roles": [
+      {
+        "name": "佐城雪美",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "中泽美奈",
+    "kana": "なかざわ みな"
+  },
+  {
+    "id": "bgm-33935",
+    "name": "天野聡美",
+    "url": "https://bgm.tv/person/33935",
+    "photo": "photos/series/bgm-33935.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b2/a5/33935_prsn_ExZpp.jpg?r=1708700516",
+    "roles": [
+      {
+        "name": "白菊萤",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "天野聪美",
+    "kana": "あまの さとみ"
+  },
+  {
+    "id": "bgm-10099",
+    "name": "高橋花林",
+    "url": "https://bgm.tv/person/10099",
+    "photo": "photos/base/bgm-10099.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2e/12/10099_prsn_aQKQE.jpg?r=1470959123",
+    "roles": [
+      {
+        "name": "森久保乃乃",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高桥花林",
+    "kana": "たかはし かりん"
+  },
+  {
+    "id": "bgm-14897",
+    "name": "深川芹亜",
+    "url": "https://bgm.tv/person/14897",
+    "photo": "photos/series/bgm-14897.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e1/4e/14897_prsn_0KADc.jpg",
+    "roles": [
+      {
+        "name": "喜多日菜子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "深川芹亚",
+    "kana": "ふかがわ せりあ"
+  },
+  {
+    "id": "bgm-18087",
+    "name": "高田憂希",
+    "url": "https://bgm.tv/person/18087",
+    "photo": "photos/base/bgm-18087.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/be/36/18087_prsn_87vIV.jpg?r=1632479127",
+    "roles": [
+      {
+        "name": "依田芳乃",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "高田忧希",
+    "kana": "たかだ ゆうき"
+  },
+  {
+    "id": "bgm-24793",
+    "name": "原田彩楓",
+    "url": "https://bgm.tv/person/24793",
+    "photo": "photos/base/bgm-24793.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fa/a7/24793_prsn_K0YP1.jpg?r=1706274202",
+    "roles": [
+      {
+        "name": "三船美优",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原田彩枫",
+    "kana": "はらだ さやか"
+  },
+  {
+    "id": "bgm-20038",
+    "name": "鈴木みのり",
+    "url": "https://bgm.tv/person/20038",
+    "photo": "photos/base/bgm-20038.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/ec/20038_prsn_7pody.jpg",
+    "roles": [
+      {
+        "name": "藤原肇",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "铃木实里",
+    "kana": "すずき みのり"
+  },
+  {
+    "id": "bgm-29850",
+    "name": "武田羅梨沙多胡",
+    "url": "https://bgm.tv/person/29850",
+    "photo": "photos/series/bgm-29850.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/84/11/29850_prsn_9fSsd.jpg?r=1703521225",
+    "roles": [
+      {
+        "name": "喜多见柚",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "武田罗梨沙多胡",
+    "kana": "たけだ らりさ たご"
+  },
+  {
+    "id": "bgm-15454",
+    "name": "新田ひより",
+    "url": "https://bgm.tv/person/15454",
+    "photo": "photos/series/bgm-15454.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/06/cb/15454_prsn_6tkT4.jpg?r=1520257271",
+    "roles": [
+      {
+        "name": "道明寺歌铃",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "新田日和",
+    "kana": "にった ひより"
+  },
+  {
+    "id": "bgm-31408",
+    "name": "藤本彩花",
+    "url": "https://bgm.tv/person/31408",
+    "photo": "photos/series/bgm-31408.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/85/02/31408_prsn_9x9kI.jpg?r=1585646101",
+    "roles": [
+      {
+        "name": "栋方爱海",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "藤本彩花",
+    "kana": "ふじもと あやか"
+  },
+  {
+    "id": "bgm-35512",
+    "name": "集貝はな",
+    "url": "https://bgm.tv/person/35512",
+    "photo": "photos/series/bgm-35512.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/04/b1/35512_prsn_ynnNg.jpg",
+    "roles": [
+      {
+        "name": "的场梨沙",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "集贝花",
+    "kana": "ためがい はな"
+  },
+  {
+    "id": "bgm-16264",
+    "name": "朝井彩加",
+    "url": "https://bgm.tv/person/16264",
+    "photo": "photos/base/bgm-16264.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2c/01/16264_prsn_eDeSy.jpg",
+    "roles": [
+      {
+        "name": "早坂美玲",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "朝井彩加",
+    "kana": "あさい あやか"
+  },
+  {
+    "id": "bgm-21644",
+    "name": "青木志貴",
+    "url": "https://bgm.tv/person/21644",
+    "photo": "photos/series/bgm-21644.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/28/c4/21644_prsn_bB66j.jpg",
+    "roles": [
+      {
+        "name": "二宫飞鸟",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "青木志贵",
+    "kana": "あおき しき"
+  },
+  {
+    "id": "bgm-20184",
+    "name": "嘉山未紗",
+    "url": "https://bgm.tv/person/20184",
+    "photo": "photos/series/bgm-20184.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/96/6b/20184_prsn_PIMXj.jpg?r=1743928985",
+    "roles": [
+      {
+        "name": "胁山珠美",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "嘉山未纱",
+    "kana": "かやま みさ"
+  },
+  {
+    "id": "bgm-31136",
+    "name": "市ノ瀬加那",
+    "url": "https://bgm.tv/person/31136",
+    "photo": "photos/base/bgm-31136.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/eb/38/31136_prsn_BfZxJ.jpg?r=1737363637",
+    "roles": [
+      {
+        "name": "莱拉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "市之濑加那",
+    "kana": "いちのせ かな"
+  },
+  {
+    "id": "bgm-50371",
+    "name": "大木咲絵子",
+    "url": "https://bgm.tv/person/50371",
+    "photo": "photos/series/bgm-50371.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/f1/cd/50371_prsn_8UCuk.jpg",
+    "roles": [
+      {
+        "name": "大石泉",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "大木咲绘子",
+    "kana": "おおき　さえこ"
+  },
+  {
+    "id": "bgm-32495",
+    "name": "二ノ宮ゆい",
+    "url": "https://bgm.tv/person/32495",
+    "photo": "photos/series/bgm-32495.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/fb/6c/32495_prsn_Kt9kI.jpg?r=1748180850",
+    "roles": [
+      {
+        "name": "八神牧野",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "二之宫由衣",
+    "kana": "にのみや ゆい"
+  },
+  {
+    "id": "bgm-16266",
+    "name": "村中知",
+    "url": "https://bgm.tv/person/16266",
+    "photo": "photos/series/bgm-16266.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/36/8c/16266_prsn_0hPeA.jpg",
+    "roles": [
+      {
+        "name": "大和亚季",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "村中知",
+    "kana": "むらなか とも"
+  },
+  {
+    "id": "bgm-20631",
+    "name": "小市眞琴",
+    "url": "https://bgm.tv/person/20631",
+    "photo": "photos/series/bgm-20631.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e2/e6/20631_prsn_bTC2c.jpg",
+    "roles": [
+      {
+        "name": "结城晴",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小市真琴",
+    "kana": "こいち まこと"
+  },
+  {
+    "id": "bgm-27900",
+    "name": "長野佑紀",
+    "url": "https://bgm.tv/person/27900",
+    "photo": "photos/series/bgm-27900.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/d3/d2/27900_prsn_Ns254.jpg",
+    "roles": [
+      {
+        "name": "小关丽奈",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "长野佑纪",
+    "kana": "ながの ゆき"
+  },
+  {
+    "id": "bgm-27824",
+    "name": "花井美春",
+    "url": "https://bgm.tv/person/27824",
+    "photo": "photos/series/bgm-27824.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b7/b5/27824_prsn_H12DG.jpg",
+    "roles": [
+      {
+        "name": "村上巴",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "花井美春",
+    "kana": "はない みはる"
+  },
+  {
+    "id": "bgm-30881",
+    "name": "会沢紗弥",
+    "url": "https://bgm.tv/person/30881",
+    "photo": "photos/base/bgm-30881.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/90/82/30881_prsn_AIJiD.jpg",
+    "roles": [
+      {
+        "name": "关裕美",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "会泽纱弥",
+    "kana": "あいざわ さや"
+  },
+  {
+    "id": "bgm-22928",
+    "name": "春野ななみ",
+    "url": "https://bgm.tv/person/22928",
+    "photo": "photos/series/bgm-22928.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/cc/c7/22928_prsn_90g2l.jpg",
+    "roles": [
+      {
+        "name": "上田铃帆",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "春野七海",
+    "kana": "はるの ななみ"
+  },
+  {
+    "id": "bgm-24865",
+    "name": "井上ほの花",
+    "url": "https://bgm.tv/person/24865",
+    "photo": "photos/base/bgm-24865.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/05/65/24865_prsn_vzDgz.jpg",
+    "roles": [
+      {
+        "name": "浅利七海",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "井上穗乃花",
+    "kana": "いのうえ ほのか"
+  },
+  {
+    "id": "bgm-33169",
+    "name": "神谷早矢佳",
+    "url": "https://bgm.tv/person/33169",
+    "photo": "photos/series/bgm-33169.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/5d/9d/33169_prsn_A4rXs.jpg?r=1534841987",
+    "roles": [
+      {
+        "name": "南条光",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "神谷早矢佳",
+    "kana": "かみたに さやか"
+  },
+  {
+    "id": "bgm-10503",
+    "name": "花守ゆみり",
+    "url": "https://bgm.tv/person/10503",
+    "photo": "photos/base/bgm-10503.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/0f/09/10503_prsn_J4ENO.jpg?r=1708784297",
+    "roles": [
+      {
+        "name": "佐藤心",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "花守由美里",
+    "kana": "はなもり ゆみり"
+  },
+  {
+    "id": "bgm-30531",
+    "name": "河瀬茉希",
+    "url": "https://bgm.tv/person/30531",
+    "photo": "photos/base/bgm-30531.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2e/6b/30531_prsn_94y4m.jpg",
+    "roles": [
+      {
+        "name": "桐生司",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "河濑茉希",
+    "kana": "かわせ まき"
+  },
+  {
+    "id": "bgm-21559",
+    "name": "花谷麻妃",
+    "url": "https://bgm.tv/person/21559",
+    "photo": "photos/series/bgm-21559.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/4d/5e/21559_prsn_9t0JE.jpg?r=1615079255",
+    "roles": [
+      {
+        "name": "遊佐梢",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "花谷麻妃",
+    "kana": "はなたに まき"
+  },
+  {
+    "id": "bgm-53122",
+    "name": "小森結梨",
+    "url": "https://bgm.tv/person/53122",
+    "photo": "photos/series/bgm-53122.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/71/4f/53122_prsn_drTqH.jpg",
+    "roles": [
+      {
+        "name": "古贺小春",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "小森结梨",
+    "kana": "こもり ゆり"
+  },
+  {
+    "id": "bgm-32390",
+    "name": "松永あかね",
+    "url": "https://bgm.tv/person/32390",
+    "photo": "photos/series/bgm-32390.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c9/eb/32390_prsn_8v3Q3.jpg?r=1717043849",
+    "roles": [
+      {
+        "name": "伊芙·桑塔克劳斯",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "松永茜",
+    "kana": "まつなが あかね"
+  },
+  {
+    "id": "bgm-15326",
+    "name": "原涼子",
+    "url": "https://bgm.tv/person/15326",
+    "photo": "photos/series/bgm-15326.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/05/f3/15326_prsn_Qaxaz.jpg",
+    "roles": [
+      {
+        "name": "望月圣",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "原凉子",
+    "kana": "はら すずこ"
+  },
+  {
+    "id": "bgm-33037",
+    "name": "森下来奈",
+    "url": "https://bgm.tv/person/33037",
+    "photo": "photos/series/bgm-33037.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/c7/ab/33037_prsn_86mNw.jpg",
+    "roles": [
+      {
+        "name": "鹰富士茄子",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "森下来奈",
+    "kana": "もりした らな"
+  },
+  {
+    "id": "bgm-39394",
+    "name": "梅澤めぐ",
+    "url": "https://bgm.tv/person/39394",
+    "photo": "photos/series/bgm-39394.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b6/24/39394_prsn_uHCuC.jpg",
+    "roles": [
+      {
+        "name": "辻野朱里",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "梅泽惠",
+    "kana": "うめざわ めぐ"
+  },
+  {
+    "id": "bgm-20701",
+    "name": "富田美憂",
+    "url": "https://bgm.tv/person/20701",
+    "photo": "photos/base/bgm-20701.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/e5/a0/20701_prsn_3sfX0.jpg?r=1562761023",
+    "roles": [
+      {
+        "name": "砂塚晶",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "富田美忧",
+    "kana": "とみた みゆ"
+  },
+  {
+    "id": "bgm-35173",
+    "name": "星希成奏",
+    "url": "https://bgm.tv/person/35173",
+    "photo": "photos/series/bgm-35173.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/cd/79/35173_prsn_PCJeT.jpg?r=1788283561",
+    "roles": [
+      {
+        "name": "梦见梨亚梦",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "星希成奏",
+    "kana": "ほしき せえな"
+  },
+  {
+    "id": "bgm-21385",
+    "name": "佐倉薫",
+    "url": "https://bgm.tv/person/21385",
+    "photo": "photos/series/bgm-21385.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/b9/ce/21385_prsn_cTRZZ.jpg?r=1454600395",
+    "roles": [
+      {
+        "name": "黑埼千岁",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "佐仓薰",
+    "kana": "さくら かおる"
+  },
+  {
+    "id": "bgm-34222",
+    "name": "関口理咲",
+    "url": "https://bgm.tv/person/34222",
+    "photo": "photos/series/bgm-34222.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/2d/1e/34222_prsn_j8xOT.jpg?r=1743320568",
+    "roles": [
+      {
+        "name": "白雪千夜",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "关口理咲",
+    "kana": "せきぐち りさ"
+  },
+  {
+    "id": "bgm-34404",
+    "name": "立花日菜",
+    "url": "https://bgm.tv/person/34404",
+    "photo": "photos/base/bgm-34404.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/49/ab/34404_prsn_l4dCp.jpg?r=1564558147",
+    "roles": [
+      {
+        "name": "久川凪",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "立花日菜",
+    "kana": "たちばな ひな"
+  },
+  {
+    "id": "bgm-28045",
+    "name": "長江里加",
+    "url": "https://bgm.tv/person/28045",
+    "photo": "photos/base/bgm-28045.webp",
+    "imageUrl": "https://lain.bgm.tv/r/400/pic/crt/l/93/cb/28045_prsn_OqNoZ.jpg?r=1690867355",
+    "roles": [
+      {
+        "name": "久川飒",
+        "work": "偶像大师 灰姑娘女孩 星光舞台",
+        "url": "https://bgm.tv/subject/138886/characters",
+        "book": "imas"
+      }
+    ],
+    "cn": "长江里加",
+    "kana": "ながえ りか"
+  }
+]

@@ -1,0 +1,7 @@
+.quiz .explain strong{flex-wrap:wrap}
+.optionHint{margin-left:6px;font-size:12px;font-weight:400;color:var(--muted)}
+.quiz .option[aria-haspopup="dialog"] + .zoomChoice{bottom:52px}
+.quiz .option[aria-haspopup="dialog"]:hover b{text-decoration:underline;text-underline-offset:4px}
+.quiz .option.incorrect:hover{border-color:var(--bad);background:var(--badbg)}
+.quiz .option.incorrect:hover kbd{background:var(--badbg);color:var(--bad)}
+.quiz .option[aria-haspopup="dialog"]:hover:not(.right,.incorrect){border-color:var(--soft);background:var(--panel)}

@@ -80,5 +80,30 @@ v1.1 沿用 v1.0 的本地档案，位置为 `%LOCALAPPDATA%\BubeiShengyou\Profi
 
 基础名录来自 [Bangumi Wiki Archive](https://github.com/bangumi/Archive)（2026 年 12 月 8 日快照），系列和照片来自 [Bangumi 公开 API](https://github.com/bangumi/api)。补充角色参考 [踏切時間演职员记录](https://www.mau2.com/anime/fumikirijikan) 和 [WEB ザテレビジョン](https://thetv.jp/person/2000040687/)。
 
-人物与角色页保留来源链接。若发现照片错配、同名混淆或出演记录遗漏，请在 [Issues](https://github.com/HanserEteRiRi/seiyuu-recall/issues) 附上声优名、相关作品和可核对的出处。照片权利归原权利人所有，公开再分发许可尚未逐一核实。
+人物与角色页保留来源链接。若发现照片错配、同名混淆或出演记录遗漏，请在 [Issues](https://github.com/HanserEteRiRi/seiyuu-recall/issues) 附上声优名、相关作品和可核对的出处。照片权利归原权利人所有。若需另行分发，请自行核实授权。首页使用[原创插画](docs/artwork.md)。
 
+## 开发与验证
+
+使用 Node.js 24、Python 3.12、Windows 自带的 .NET Framework C# 编译器。首次构建需联网获取 npm 依赖和指定版本的 WebView2 SDK。构建脚本核对 SDK 的 SHA-256，随后会复用缓存。
+
+```powershell
+npm.cmd ci
+npm.cmd run data
+npm.cmd run dev
+```
+
+```powershell
+npm.cmd test
+npm.cmd run package
+npm.cmd run smoke
+$p = Start-Process -FilePath '.\release\不背声优.exe' -ArgumentList '--smoke .cache\wintest\home.png' -WindowStyle Hidden -PassThru -Wait
+$p.ExitCode
+Get-Content .cache\wintest\home.json
+```
+
+- `npm.cmd test` 验证离线资源、五本辞书、四种题型、混合出题的全员覆盖、错题重练、间隔复习与备份校验。
+- `npm.cmd run package` 先合并名录，再编译前端，最后通过 `desktop/build.mjs` 嵌入资源，生成 Windows x64 单文件 `release/不背声优.exe`。程序通过 WebView2 在内存中按需读取压缩包里的本地资源。
+- `npm.cmd run smoke` 使用本机 Edge 的无头模式检查导航和筛选的位置、资料标签、四种题型答后的全部选项，以及在未答题、已答题和整组答完时关闭进程后重启的状态。截图位于 `.cache/screens/`。上面的 Windows 原生启动检查另用独立的测试档案，不影响正式学习记录。
+- [声优详细资料与经历](tools/profiles/README.md) 可通过 `npm.cmd run profiles` 从本地档案生成。资料与答题数据分开打包，第一次查看人物详情时才读取，用于查阅的原始页面需要联网。
+- 数据抓取和核对步骤见[基础名录](tools/catalog/README.md)及[系列辞书](tools/series/README.md)。更新数据后重新打包即可。运行软件无需下载器、开发工具或 `.cache`。
+- [AGENTS.md](AGENTS.md) 保存本项目的子模型分工要求。
